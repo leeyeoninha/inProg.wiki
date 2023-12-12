@@ -109,3 +109,20 @@ spring.datasource.password=1234
 mybatis.mapper-locations: classpath:mappers/*.xml
 mybatis.configuration.map-underscore-to-camel-case: true
 ```
+
+## Mapper 작성
+/resources/mappers/memberMapper.xmld의 필요 SQL 작성
+```bash
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+        <!-- name space 는 Mapper.java 위치 -->
+<mapper namespace="com.inha.demo.member.mapper.MemberMapper">
+    <!-- resultType : 리턴 타입을 의미 -->
+    <select id="getMemberByName" resultType="com.inha.demo.member.dto.Member">
+        select * from member where name = #{name}
+    </select>
+</mapper>
+```
+

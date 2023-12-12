@@ -43,14 +43,17 @@ Vue.js를 생성하고 관리하는 명령행 도구
 ```bash
 npm install -g @vue/cli
 ```
-
-### 플러그인 설치
-- Vue Language Features (Volar) 
-
 ### Vue Project 생성
 ```bash
 vue create my-app
 ```
+* **vue: 이 시스템에서 스크립트를 실행 할 수 없으므로...** 오류 발생시 cmd를 관리자 모드로 실행 후 명령어 입력
+
+
+### 플러그인 설치
+- Vue Language Features (Volar) 
+
+
 Vue version : Vue 2
 
 ### Run Vue Project

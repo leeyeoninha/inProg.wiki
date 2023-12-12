@@ -12,17 +12,16 @@ vscode에서 실행 가능하도록 플러그인을 설치한다.
 - Spring Boot Extension Pack
 - Extension Pack For Java
 
-## 실행 방법 1 - Project build & Run
-Project를 직접 build 하고 .jar파일을 직접 실행한다.
-```
-1  ./gradlew build
-2. build/libs 폴더 이동
-3. java -jar <jar파일 이름>.jar
-```
+## Java 설치
+- ctrl + shift + p
+- Install New JDK 입력
+- 17(LTS) 선택 및 Download
+- 설치된 파일 실행
+- vscode reload
 
-## 실행 방법 2 - Project Run
-- vscode으로 프로젝트를 Open
-- 기본적으로 생성된 DemoApplication의 run 버튼으로 실행
+
+## Project Run
+- DemoApplication의 run 버튼으로 실행
 
 
 

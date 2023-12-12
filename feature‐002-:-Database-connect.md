@@ -98,6 +98,7 @@ runtimeOnly 'com.mysql:mysql-connector-j'
 ## Database 연결 설정
 application.properties의 Database관련 정보, Mybatis 설정 필요
 ```bash
+# Database Connect
 spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
 spring.datasource.url=jdbc:mysql://localhost:3306/my_database?serverTimezone=UTC&characterEncoding=UTF-8
 spring.datasource.username=root

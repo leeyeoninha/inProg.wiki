@@ -119,6 +119,7 @@ public class WebConfig implements WebMvcConfigurer {
     }
 }
 ```
+
 ### MainController.java
 - GET /hello API 요청을 처리하는 컨트롤러
 - Parameter로 name을 요청받아 Hello name으로 응답
@@ -132,6 +133,7 @@ public class MainController {
         return "Hello "+name;
     }
 }
+```
 
 #### @GetMapping
 HTTP Get 요청을 특정 메소드와 매핑한다.

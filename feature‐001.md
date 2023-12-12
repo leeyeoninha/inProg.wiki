@@ -52,8 +52,6 @@ vue create my-app
 
 ### 플러그인 설치
 - Vue Language Features (Volar) 
-- vscode로 vue project 오픈시 vscode가 자동으로 플러그인을 추천해주기도 함
-   - Do you want to install the recommended 'Vue Language Feature (Volar)' extension from Vue for App.vue?
 
 
 Vue version : Vue 2

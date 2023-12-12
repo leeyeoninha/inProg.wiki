@@ -78,3 +78,33 @@ INSERT INTO member (name, age) VALUES ('Park', 50);
 # 확인
 select * from member;
 ```
+
+# SpringBoot 데이터베이스 연결 설정
+## 의존성 추가
+- Mysql connect, Mybatis, 스프링부트 기본 의존성 추가 
+
+```bash
+# build.gradle에 추가
+// Spring boot의 기본적인 의존성
+implementation 'org.springframework.boot:spring-boot-starter'
+
+// Mybatis 사용
+implementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter:2.3.1'
+testImplementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter-test:2.3.1'
+
+// Mysql connect
+runtimeOnly 'com.mysql:mysql-connector-j'
+```
+## Database 연결 설정
+application.properties의 Database관련 정보, Mybatis 설정 필요
+```bash
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+spring.datasource.url=jdbc:mysql://localhost:3306/my_database?serverTimezone=UTC&characterEncoding=UTF-8
+spring.datasource.username=root
+spring.datasource.password=1234
+
+
+# Mybatis
+mybatis.mapper-locations: classpath:mappers/*.xml
+mybatis.configuration.map-underscore-to-camel-case: true
+```

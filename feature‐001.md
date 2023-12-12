@@ -33,7 +33,9 @@ Project를 직접 build 하고 .jar파일을 직접 실행한다.
 [https://nodejs.org/en](https://nodejs.org/en) 에서 Node 설치
 
 NodeJS는 javascript 런타임 엔진이며
+
 NodeJS를 설치하면 NPM(Node Package Manager)라는 패키지 관리자도 함께 설치 됩니다.
+
 NPM을 통해 Vue.js, Vue CLI등 필요한 라이브러리, 패키지 를 쉽게 설치 가능합니다.
 
 ### vue/cli 설치

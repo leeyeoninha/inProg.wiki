@@ -59,6 +59,7 @@ Vue version : Vue 2
 
 
 
+
 ## Run Vue Project
 ```bash
 # 생성된 Project 내부로 이동
@@ -86,3 +87,58 @@ package.json의 코드 수정
 ```bash
 npm install
 ```
+
+
+
+
+# 그외 추가된 Code description
+## Backend
+### WebConfig.java
+
+CORS(Cross-Origin Resource Sharing) 설정을 위한 것입니다.
+
+CORS 정책은 웹 페이지가 다른 도메인의 리소스에 접근하려 할 때, 
+
+보안상의 이유로 이를 제한하는 웹 브라우저의 기능입니다. 
+
+서로 다른 도메인 간에 리소스 공유를 허용하려면 서버에서 웹 브라우저에게 이를 허용한다는 정보를 전달해야 합니다.
+
+
+```java
+@Configuration
+public class WebConfig implements WebMvcConfigurer {
+
+    @Override
+    public void addCorsMappings(CorsRegistry registry) {
+        registry.addMapping("/**")
+                .allowedOrigins("http://localhost:3000") // Vue.js 서버 주소
+                .allowedMethods("*") // 허용할 HTTP 메소드 (GET, POST, PUT, DELETE 등)
+                .allowedHeaders("*") // 허용할 헤더
+                .allowCredentials(true)
+                .maxAge(3600); // 사전 전달 요청(Preflight request) 캐시 시간
+    }
+}
+```
+### MainController.java
+- GET /hello API 요청을 처리하는 컨트롤러
+- Parameter로 name을 요청받아 Hello name으로 응답
+
+```java
+@RestController
+public class MainController {
+
+    @GetMapping("/hello")
+    public String sayHellow(@RequestParam("name") String name){
+        return "Hello "+name;
+    }
+}
+
+#### @GetMapping
+HTTP Get 요청을 특정 메소드와 매핑한다.
+
+비슷한 것으로 @PostMapping, @PutMapping이 존재한다.
+
+
+#### @RequestParam
+클라이언트로부터 전달받은 HTTP 요청 파라미터를 메소드의 인자로 사용하게 해준다.
+

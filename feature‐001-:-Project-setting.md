@@ -78,8 +78,11 @@ package.json의 코드 수정
 ```
 
 
-### npm install
-필요 package install
+### Package install
+
+- 샘플 코드를 checkout 했을 경우
+- package가 없을 경우
+
 ```bash
 npm install
 ```

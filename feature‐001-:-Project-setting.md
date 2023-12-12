@@ -144,3 +144,22 @@ HTTP Get 요청을 특정 메소드와 매핑한다.
 #### @RequestParam
 클라이언트로부터 전달받은 HTTP 요청 파라미터를 메소드의 인자로 사용하게 해준다.
 
+
+### FrontEnd
+
+```bash
+# axios install
+npm install axios
+```
+
+axios 라이브러리를 사용하여 HTTP GET 요청을 보내고 응답을 처리하는 코드
+```javascript
+ axios.get(`http://localhost:8080/hello?name=${this.name}`)
+        .then(response => {
+          this.msg = response.data;
+        })
+        .catch(error => {
+          console.error(error);
+        });
+```
+

@@ -5,6 +5,7 @@
 - ADD DEPENDENCIES에서 필요한 의존성을 주가한다.
    * DEPENDENCIES : Spring Web 추가
 - GENERATE
+- build.gradle에서 version 변경 : 2.6.4
 
 ## 플러그인 설치
 vscode에서 실행 가능하도록 플러그인을 설치한다.

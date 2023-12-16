@@ -83,8 +83,8 @@ INSERT INTO member (name, age) VALUES ('Park', 50);
 select * from member;
 ```
 
-# 3 SpringBoot 데이터베이스 연결 설정
-## 3.1 의존성 추가
+# 2 SpringBoot 데이터베이스 연결 설정
+## 2.1 의존성 추가
 - Mysql connect, Mybatis, 스프링부트 기본 의존성 추가 
 
 ```bash
@@ -99,7 +99,7 @@ testImplementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter-test:2.3
 // Mysql connect
 runtimeOnly 'com.mysql:mysql-connector-j'
 ```
-## 3.2 Database 연결 설정
+## 2.2 Database 연결 설정
 application.properties의 Database관련 정보, Mybatis 설정 필요
 ```bash
 # Database Connect
@@ -114,7 +114,7 @@ mybatis.mapper-locations: classpath:mappers/*.xml
 mybatis.configuration.map-underscore-to-camel-case: true
 ```
 
-## Mapper 작성
+## 2.3 Mapper 작성
 /resources/mappers/memberMapper.xmld의 필요 SQL 작성
 ```bash
 <?xml version="1.0" encoding="UTF-8"?>

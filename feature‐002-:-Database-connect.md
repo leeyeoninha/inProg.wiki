@@ -1,9 +1,9 @@
-# 1 Database install 
-## 1.1 MYSQL 직접 설치
+# 1-Database install 
+## 1.1-MYSQL 직접 설치
 [https://dev.mysql.com/downloads/installer/](https://dev.mysql.com/downloads/installer/)에서 버전에 맞는 Mysql을 직접 설치 한다.
 
 
-## 1.2 Docker 를 사용하여  Mysql 설치
+## 1.2-Docker 를 사용하여  Mysql 설치
 Docker는 컨테이너를 사용해 어플리케이션을 신속하게 구축, 테스트 및 배포할수 있는 소프트웨어 플랫폼이며
 
 [Docker](https://www.docker.com/products/docker-desktop/)에서 os에 맞는 버전 설치
@@ -13,7 +13,7 @@ Docker는 컨테이너를 사용해 어플리케이션을 신속하게 구축, �
 $ docker -v
 ```
 
-## 1.2.1 Mysql 설치
+## 1.2.1-Mysql 설치
 Mysql은 Docker를 이용하서 설치한다.
 ```bash
 # Mysql 이미지 다운로드
@@ -35,7 +35,7 @@ $ docker ps
 
 
 
-## 1.2.2 Mysql Docker 컨테이너 중지/시작/재시작
+## 1.2.2-Mysql Docker 컨테이너 중지/시작/재시작
 ```bash
 # MySQL Docker 컨테이너 중지
 $ docker stop mysql-container
@@ -47,14 +47,14 @@ $ docker start mysql-container
 $ docker restart mysql-container
 ```
 
-## 1.2.3 Mysql Docker 컨테이너 접속
+## 1.2.3-Mysql Docker 컨테이너 접속
 ```bash
 $ docker exec -it mysql-container bash
 root@dc557b92f573:/# mysql -u root -p
 Enter password: 
 ```
 
-## 1.2.4 Mysql database, user 생성 및 접속
+## 1.2.4-Mysql database, user 생성 및 접속
 ```bash
 # database 생성
 CREATE DATABASE my_database default CHARACTER SET UTF8; 
@@ -64,7 +64,7 @@ SHOW DATABASES; # > #은 mysql에서 주석 입니다.
 USE my_database
 ```
 
-## 1.2.5 Sampel Table 생성& 확인
+## 1.2.5-Sampel Table 생성& 확인
 ```bash
 #Sample Table
 CREATE TABLE member (
@@ -83,8 +83,8 @@ INSERT INTO member (name, age) VALUES ('Park', 50);
 select * from member;
 ```
 
-# 2 SpringBoot 데이터베이스 연결 설정
-## 2.1 의존성 추가
+# 2-SpringBoot 데이터베이스 연결 설정
+## 2.1-의존성 추가
 - Mysql connect, Mybatis, 스프링부트 기본 의존성 추가 
 
 ```bash
@@ -99,7 +99,7 @@ testImplementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter-test:2.3
 // Mysql connect
 runtimeOnly 'com.mysql:mysql-connector-j'
 ```
-## 2.2 Database 연결 설정
+## 2.2-Database 연결 설정
 application.properties의 Database관련 정보, Mybatis 설정 필요
 ```bash
 # Database Connect
@@ -114,7 +114,7 @@ mybatis.mapper-locations: classpath:mappers/*.xml
 mybatis.configuration.map-underscore-to-camel-case: true
 ```
 
-## 2.3 Mapper 작성
+## 2.3-Mapper 작성
 /resources/mappers/memberMapper.xmld의 필요 SQL 작성
 ```bash
 <?xml version="1.0" encoding="UTF-8"?>

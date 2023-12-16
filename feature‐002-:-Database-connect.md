@@ -133,8 +133,9 @@ mybatis.configuration.map-underscore-to-camel-case: true
 </mapper>
 ```
 
-
-# 3-Spring MVC
+# 3-기타 코드 설명
+## 3.1-Backend
+### 3.1.2-Spring MVC
 Model-View-Controller의 약자로, 어플리케이션의 구조를 세 가지 주요 컴포넌트로 분리하여 개발 하는 패턴
 * Model : 비즈니스 로직과 데이터를 담당하는 부분
   * Service : 비지니스 로직을 처리하는 역할 수행
@@ -143,5 +144,9 @@ mybatis.configuration.map-underscore-to-camel-case: true
 
 * View : 사용자에게 보여지는 화면을 담당하는 부분
 * Controller : 사용자의 요청을 처리하고, 비즈니스 로직을 호출하며 Model과 View를 연결하는 역할
+
+### 3.1.2-기타 어노테이션
+* @Service : 비즈니스 로직을 처리(Service)를 처리하기 위한 클래스에 지정
+* @Mapper : Mybatis의 데이터 베이스와의 연동을 위한 인터페이스에 지정하며 SQL 매핑파일(XML)과 매핑 작업을 처리한다.
 
 

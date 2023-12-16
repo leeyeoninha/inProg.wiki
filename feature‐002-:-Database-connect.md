@@ -1,4 +1,7 @@
 # 1-Database install 
+
+Mysql은 Local 환경에 직접설치, Docker Container를 이용한 설치 2가지 방법 중 선택
+
 ## 1.1-MYSQL 직접 설치
 [https://dev.mysql.com/downloads/installer/](https://dev.mysql.com/downloads/installer/)에서 버전에 맞는 Mysql을 직접 설치 한다.
 

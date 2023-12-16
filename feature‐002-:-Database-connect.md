@@ -133,3 +133,15 @@ mybatis.configuration.map-underscore-to-camel-case: true
 </mapper>
 ```
 
+
+# 3-Spring MVC
+Model-View-Controller의 약자로, 어플리케이션의 구조를 세 가지 주요 컴포넌트로 분리하여 개발 하는 패턴
+* Model : 비즈니스 로직과 데이터를 담당하는 부분
+  * Service : 비지니스 로직을 처리하는 역할 수행
+  * DTO (Data Transfer Object) : 데이터 전송을 위한 객체로, 데이터를 담고 전송하는 역할이다. DTO는 주로 데이터의 구조를 정의하고, 데이터의 읽기 접근자(getter), 쓰기 접근자(setter)를 가지고 있다.
+  * DAO (Data Access Object) : 데이터베이스와 직접적으로 상호작용 하는 역할을 담당하는 객체로 필요 쿼리를 실행하고 결과 데이터를 변환을 처리한다.
+
+* View : 사용자에게 보여지는 화면을 담당하는 부분
+* Controller : 사용자의 요청을 처리하고, 비즈니스 로직을 호출하며 Model과 View를 연결하는 역할
+
+

@@ -135,13 +135,9 @@ public class MainController {
     }
 }
 ```
-#### 3.1.2.1-@RestController 
-Rest API 엔드 포인트를 처리하는 컨트롤러로 동작하도록 설정
+- @RestController : Rest API 엔드 포인트를 처리하는 컨트롤러로 동작하도록 설정
 
-#### 3.1.2.2-@GetMapping
-HTTP Get 요청을 특정 메소드와 매핑한다.
-
-비슷한 것으로 @PostMapping, @PutMapping이 존재한다.
+- @GetMapping : HTTP Get 요청을 특정 메소드와 매핑하며 Post요청에는 @PostMapping,Put요청에는 @PutMapping를 사용한다.
 
 
 #### 3.1.2.3-@RequestParam

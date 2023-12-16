@@ -7,13 +7,13 @@
 - GENERATE
 - build.gradle에서 version 변경 : 2.6.4
 
-## 플러그인 설치
+## 1.2-플러그인 설치
 vscode에서 실행 가능하도록 플러그인을 설치한다.
 
 - Spring Boot Extension Pack
 - Extension Pack For Java
 
-## Java 설치
+## 1.3-Java 설치
 - ctrl + shift + p
 - Install New JDK 입력
 - 17(LTS) 선택 및 Download
@@ -21,15 +21,15 @@ vscode에서 실행 가능하도록 플러그인을 설치한다.
 - vscode reload
 
 
-## Project Run
+## 1.4-Project Run
 - DemoApplication의 run 버튼으로 실행
 
 
 
 --------------------------------------------------------
-# Vue 프로젝트 생성
+# 2-Vue 프로젝트 생성
 
-## Node 설치
+## 2.1-Node 설치
 [https://nodejs.org/en](https://nodejs.org/en) 에서 Node 설치
 
 NodeJS는 javascript 런타임 엔진이며
@@ -38,12 +38,12 @@ NodeJS를 설치하면 NPM(Node Package Manager)라는 패키지 관리자도 �
 
 NPM을 통해 Vue.js, Vue CLI등 필요한 라이브러리, 패키지 를 쉽게 설치 가능합니다.
 
-## vue/cli 설치
+## 2.2-vue/cli 설치
 Vue.js를 생성하고 관리하는 명령행 도구
 ```bash
 npm install -g @vue/cli
 ```
-## Vue Project 생성
+## 2.3-Vue Project 생성
 vue project 생성후 버전 2 선택
 
 ```bash
@@ -54,14 +54,14 @@ Vue version : Vue 2
 * vue: 이 시스템에서 스크립트를 실행 할 수 없으므로... 오류 발생시 cmd를 관리자 모드로 실행 후 명령어 입력
 
 
-## 플러그인 설치
+## 2.4-플러그인 설치
 - Vue Language Features (Volar) 
 
 
 
 
 
-## Run Vue Project
+## 2.5-Run Vue Project
 ```bash
 # 생성된 Project 내부로 이동
 cd my-app
@@ -72,7 +72,7 @@ npm run serve
 
 ```
 
-## 스프링부트 서버와 포트 충돌로 인해 서버 포트 변경이 필요 한 경우
+## 2.6-스프링부트 서버와 포트 충돌로 인해 서버 포트 변경이 필요 한 경우
 package.json의 코드 수정
 ```bash
 # "serve": "vue-cli-service serve",
@@ -80,7 +80,7 @@ package.json의 코드 수정
 ```
 
 
-## Package install
+## 2.7-Package install
 
 - 샘플 코드를 checkout 했을 경우
 - package가 없을 경우
@@ -92,9 +92,9 @@ npm install
 
 --------------------------------------------------------
 
-# 그외 추가된 Code description
-## Backend
-### WebConfig.java
+# 3-그외 추가된 Code description
+## 3.1-Backend
+### 3.1.1-WebConfig.java
 
 CORS(Cross-Origin Resource Sharing) 설정을 위한 것입니다.
 
@@ -121,7 +121,7 @@ public class WebConfig implements WebMvcConfigurer {
 }
 ```
 
-### MainController.java
+### 3.1.2-MainController.java
 - GET /hello API 요청을 처리하는 컨트롤러
 - Parameter로 name을 요청받아 Hello name으로 응답
 
@@ -135,22 +135,22 @@ public class MainController {
     }
 }
 ```
-#### @RestController 
+#### 3.1.2.1-@RestController 
 Rest API 엔드 포인트를 처리하는 컨트롤러로 동작하도록 설정
 
-#### @GetMapping
+#### 3.1.2.2-@GetMapping
 HTTP Get 요청을 특정 메소드와 매핑한다.
 
 비슷한 것으로 @PostMapping, @PutMapping이 존재한다.
 
 
-#### @RequestParam
+#### 3.1.2.3-@RequestParam
 클라이언트로부터 전달받은 HTTP 요청 파라미터를 메소드의 인자로 사용하게 해준다.
 
 
-### FrontEnd
+## 3.2-FrontEnd
 
-#### axios 패키지 설치
+### 3.2.1-axios 패키지 설치
 axios는 자바스크립트에서 사용되는 HTTP 클라이언트 라이브러리입니다. 이 라이브러리를 사용하면 서버에 HTTP 요청을 보내고 응답을 받을 수 있습니다.
 ```bash
 # axios install
@@ -168,7 +168,7 @@ npm install axios
           console.error(error);
         });
 ```
-#### HTML Sample Code 설명
+#### 3.2.2-HTML Sample Code 설명
 ```javascript
 <template>
   <div class="hello">

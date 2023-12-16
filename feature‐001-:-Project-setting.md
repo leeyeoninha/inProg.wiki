@@ -135,6 +135,8 @@ public class MainController {
     }
 }
 ```
+#### @RestController 
+Rest API 엔드 포인트를 처리하는 컨트롤러로 동작하도록 설정
 
 #### @GetMapping
 HTTP Get 요청을 특정 메소드와 매핑한다.

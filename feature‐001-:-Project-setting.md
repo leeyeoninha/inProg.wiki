@@ -1,6 +1,6 @@
-#1-Spring Boot 프로젝트 생성
+# 1-Spring Boot 프로젝트 생성
 
-##1.1-Create Spring Boot Project
+## 1.1-Create Spring Boot Project
 - [https://start.spring.io/](https://start.spring.io/) 에서 스프링부트 프로젝트를 생성한다.
 - ADD DEPENDENCIES에서 필요한 의존성을 주가한다.
    * DEPENDENCIES : Spring Web 추가

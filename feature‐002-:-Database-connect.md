@@ -145,6 +145,7 @@ mybatis.configuration.map-underscore-to-camel-case: true
 
 * View : 사용자에게 보여지는 화면을 담당하는 부분
 * Controller : 사용자의 요청을 처리하고, 비즈니스 로직을 호출하며 Model과 View를 연결하는 역할
+<img width="1082" alt="스크린샷 2023-12-17 오전 2 50 52" src="https://github.com/leeyeoninha/inProg/assets/30648191/f83635c5-5459-4e8f-bd46-5bee02d244d3">
 
 ### 3.1.2-Bean
 - Bean(빈) :스프링 프레임워크에서 관리되는 객체, @Service, @Mapper, @RestController등의 어노테이션을 선언하면 해당 클래스,메서드는 빈으로 등록되며 스프링의 컨테이너로부터 생성,관리 된다.

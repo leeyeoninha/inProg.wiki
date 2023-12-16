@@ -150,13 +150,16 @@ HTTP Get 요청을 특정 메소드와 매핑한다.
 
 ### FrontEnd
 
+#### axios 패키지 설치
+axios는 자바스크립트에서 사용되는 HTTP 클라이언트 라이브러리입니다. 이 라이브러리를 사용하면 서버에 HTTP 요청을 보내고 응답을 받을 수 있습니다.
 ```bash
 # axios install
 npm install axios
 ```
 
-axios 라이브러리를 사용하여 HTTP GET 요청을 보내고 응답을 처리하는 코드
+
 ```javascript
+// axios 라이브러리를 사용하여 HTTP GET 요청을 보내고 응답을 처리하는 코드
  axios.get(`http://localhost:8080/hello?name=${this.name}`)
         .then(response => {
           this.msg = response.data;
@@ -164,5 +167,17 @@ axios 라이브러리를 사용하여 HTTP GET 요청을 보내고 응답을 처
         .catch(error => {
           console.error(error);
         });
+```
+
+```javascript
+<template>
+  <div class="hello">
+    <input v-model="name" type="text" placeholder="Input Your Name">
+    // v-model 디렉티브는 양방향 데이터 바인딩을 구현하는데 사용됩니다
+    <button v-on:click="fetchHello">Send</button>
+    //v-on 디렉티브는 이벤트 처리를 위해 사용됩니다. 
+    <h1>{{ msg }}</h1>
+  </div>
+</template>
 ```
 

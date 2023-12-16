@@ -80,7 +80,7 @@ package.json의 코드 수정
 ```
 
 
-### Package install
+## Package install
 
 - 샘플 코드를 checkout 했을 경우
 - package가 없을 경우
@@ -168,7 +168,7 @@ npm install axios
           console.error(error);
         });
 ```
-
+#### HTML Sample Code 설명
 ```javascript
 <template>
   <div class="hello">

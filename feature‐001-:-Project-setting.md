@@ -168,7 +168,7 @@ npm install axios
           console.error(error);
         });
 ```
-#### 3.2.2-HTML Sample Code 설명
+### 3.2.2-HTML Sample Code 설명
 ```javascript
 <template>
   <div class="hello">

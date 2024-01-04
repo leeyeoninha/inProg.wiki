@@ -101,8 +101,8 @@ button{
 
 
 ```
-## 1.2 컴포넌트 생성
-### 1.2.1 Home.vue 생성
+## 1.2-컴포넌트 생성
+### 1.2.1-Home.vue 생성
 - '/' Path가 호출될때 랜더링 될 페이지
 ```js
 <template>
@@ -148,7 +148,7 @@ export default {
 
 ```
 
-### 1.2.2 SignUp.vue 생성
+### 1.2.2-SignUp.vue 생성
 - '/signup' Path가 호출될때 랜더링 될 페이지
 ```js
 <template>
@@ -189,8 +189,13 @@ export default {
 </script>
 
 ```
-### 1.2.3 HelloWorld.vue 삭제
+### 1.2.3-HelloWorld.vue 삭제
 - 더 이상 필요 없는 파일
+
+### 1.2.4-현재 진행 상태
+https://github.com/leeyeoninha/inProg/assets/30648191/fa7e5cc6-fb6f-44ea-95db-5889eefdeb02
+
+
 
 ## 2.1-회원가입 폼 생성
 

@@ -70,20 +70,19 @@ USE my_database
 ## 1.2.5-Sampel Table 생성& 확인
 ```bash
 #Sample Table
-CREATE TABLE member (
-    id INT AUTO_INCREMENT,
-    name VARCHAR(255),
+CREATE TABLE IF NOT EXISTS members (
+    id VARCHAR(20) PRIMARY KEY,
+    passwd VARCHAR(20),
+    name VARCHAR(30),
     age INT,
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    PRIMARY KEY (id)
+    email VARCHAR(50),
+    signuptime TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
-INSERT INTO member (name, age) VALUES ('Kim', 30);
-INSERT INTO member (name, age) VALUES ('Lee', 40);
-INSERT INTO member (name, age) VALUES ('Park', 50);
+INSERT INTO members(id,passwd,name,age,email) values('lee93','qwer1234','홍길동',24,'lee93@naver.com');
 
 # 확인
-select * from member;
+select * from members;
 ```
 
 # 2-SpringBoot 데이터베이스 연결 설정

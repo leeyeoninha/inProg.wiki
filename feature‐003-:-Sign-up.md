@@ -59,7 +59,7 @@ new Vue({
 }).$mount("#app");
 ```
 ### 1.1.4-App.vue 수정
-- <router-view></router-view>는 Vue Router에서 사용되는 특별한 컴포넌트다. 컴포넌트는 라우터가 현재 URL에 해당하는 컴포넌트를 렌더링할 때 해당 위치에 컴포넌트를 표시하는 역할을 한다.
+- router-view는 Vue Router에서 사용되는 특별한 컴포넌트다. 컴포넌트는 라우터가 현재 URL에 해당하는 컴포넌트를 렌더링할 때 해당 위치에 컴포넌트를 표시하는 역할을 한다.
 ```js
 <template>
   <div id="app">
@@ -98,7 +98,56 @@ button{
 </style>
 
 ```
-### 1.1.5
+## 1.2 컴포넌트 생성
+### 1.2.1 Home.vue 생성
+- '/' Path가 호출될때 랜더링 될 페이지
+```js
+<template>
+  <div>
+    <table>
+      <tr>
+        <th>아이디</th>
+        <th>
+          <input type="text">
+        </th>
+      </tr>
+      <tr>
+        <th>패스워드</th>
+        <th>
+          <input type="text">
+        </th>
+      </tr>
+    </table>
+    <button>로그인</button>
+    <button @click="goSignUp">회원가입</button>
+  </div>
+</template>
+
+
+<script>
+
+export default {
+  name: 'HomePage',
+  data() {
+    return {
+      name : null,
+    };
+  },
+  
+  methods: {
+    goSignUp() { // 회원가입 페이지로 이동하는 메소드 추가
+      this.$router.push('/signup');
+    }
+  },
+}
+</script>
+
+```
+
+### 1.2.2 SignUp.vue 생성
+- '/signup' Path가 호출될때 랜더링 될 페이지
+### 1.2.3 HelloWorld.vue 삭제
+- 더 이상 필요 없는 파일
 
 ## 2.1-회원가입 폼 생성
 

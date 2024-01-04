@@ -192,7 +192,7 @@ export default {
 ### 1.2.3-HelloWorld.vue 삭제
 - 더 이상 필요 없는 파일
 
-### 1.2.4-현재 진행 상태
+### 1.2.4-라우터 설정 테스트 결과
 https://github.com/leeyeoninha/inProg/assets/30648191/fa7e5cc6-fb6f-44ea-95db-5889eefdeb02
 
 

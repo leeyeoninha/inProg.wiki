@@ -80,7 +80,9 @@ export default {
   justify-content: center;
   align-items: center;
 }
-
+h2 {
+  text-align: center;
+}
 table {
   border-collapse: collapse;
   width: 100%;
@@ -97,6 +99,7 @@ button{
 }
 </style>
 
+
 ```
 ## 1.2 컴포넌트 생성
 ### 1.2.1 Home.vue 생성
@@ -104,6 +107,7 @@ button{
 ```js
 <template>
   <div>
+    <h2>메인 페이지</h2>
     <table>
       <tr>
         <th>아이디</th>
@@ -135,7 +139,7 @@ export default {
   },
   
   methods: {
-    goSignUp() { // 회원가입 페이지로 이동하는 메소드 추가
+    goSignUp() {
       this.$router.push('/signup');
     }
   },
@@ -146,6 +150,45 @@ export default {
 
 ### 1.2.2 SignUp.vue 생성
 - '/signup' Path가 호출될때 랜더링 될 페이지
+```js
+<template>
+  <div>
+    <h2>회원가입</h2>
+    <table>
+      <tr>
+        <th>아이디</th>
+        <th><input type="text"></th>
+      </tr>
+      <tr>
+        <th>패스워드</th>
+        <th><input type="text"></th>
+      </tr>
+    </table>
+    <button>회원가입</button>
+    <button @click="goHome">홈으로</button>
+  </div>
+</template>
+
+
+<script>
+
+export default {
+  name: 'SignUp',
+  data() {
+    return {
+      name : null
+    };
+  },
+  
+  methods: {
+    goHome() {
+      this.$router.push('/');
+    }
+  },
+}
+</script>
+
+```
 ### 1.2.3 HelloWorld.vue 삭제
 - 더 이상 필요 없는 파일
 

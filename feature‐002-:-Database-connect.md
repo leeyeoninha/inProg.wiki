@@ -1,6 +1,9 @@
 # 1-Database install 
 
-Mysql은 로컬 환경에 직접설치 또는 Docker Container를 이용한 설치 2가지 방법 중 선택
+Mysql은 
+- 로컬 환경에 직접설치 
+- Docker Container를 이용한 설치 
+2가지 방법 중 선택
 
 ## 1.1-MYSQL 직접 설치
 [https://dev.mysql.com/downloads/installer/](https://dev.mysql.com/downloads/installer/)에서 버전에 맞는 Mysql을 직접 설치 한다.
@@ -16,8 +19,8 @@ Docker는 컨테이너를 사용해 어플리케이션을 신속하게 구축, �
 $ docker -v
 ```
 
-## 1.2.1-Mysql 설치
-Mysql은 Docker를 이용하서 설치한다.
+## 1.2.1- Mysql 이미지 pull
+
 ```bash
 # Mysql 이미지 다운로드
 $ docker pull mysql
@@ -67,7 +70,7 @@ SHOW DATABASES; # > #은 mysql에서 주석 입니다.
 USE my_database
 ```
 
-## 1.2.5-Sampel Table 생성& 확인
+## 1.3-Sampel Table 생성& 확인
 ```bash
 #Sample Table
 CREATE TABLE IF NOT EXISTS member (
@@ -87,7 +90,7 @@ select * from member;
 
 # 2-SpringBoot 데이터베이스 연결 설정
 ## 2.1-의존성 추가
-- Mysql connect, Mybatis, 스프링부트 기본 의존성 추가 
+- Mysql, Mybatis를 사용하기 위한 의존성을 추가한다.
 
 ```bash
 # build.gradle에 추가
@@ -101,6 +104,7 @@ testImplementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter-test:2.3
 // Mysql connect
 runtimeOnly 'com.mysql:mysql-connector-j'
 ```
+
 ## 2.2-Database 연결 설정
 application.properties의 Database관련 정보, Mybatis 설정 필요
 ```bash
@@ -117,7 +121,7 @@ mybatis.configuration.map-underscore-to-camel-case: true
 ```
 
 ## 2.3-Mapper 작성
-/resources/mappers/memberMapper.xmld의 필요 SQL 작성
+/resources/mappers/memberMapper.xml의 필요 SQL 작성
 ```bash
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"

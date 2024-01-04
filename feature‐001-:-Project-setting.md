@@ -138,10 +138,7 @@ public class MainController {
 - @RestController : Rest API 엔드 포인트를 처리하는 컨트롤러로 동작하도록 설정
 
 - @GetMapping : HTTP Get 요청을 특정 메소드와 매핑하며 Post요청에는 @PostMapping,Put요청에는 @PutMapping를 사용한다.
-
-
-#### 3.1.2.3-@RequestParam
-클라이언트로부터 전달받은 HTTP 요청 파라미터를 메소드의 인자로 사용하게 해준다.
+- RequestParam : 클라이언트로부터 전달받은 HTTP 요청 파라미터를 메소드의 인자로 사용하게 해준다.
 
 
 ## 3.2-FrontEnd

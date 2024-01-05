@@ -301,8 +301,34 @@ export default {
 
 # 2-Backend
 
-## 2.1 데이터 송신
+## 2.1-Controller
+- 컨트롤러는 사용자의 요청을 받아 처리
+- 클라이언트에서 들어오는 요청을 알맞은 서비스 메소드에 연결
+- 서비스에서 처리된 결과를 클라이언트에게 반환
 
-## 2.2 회원 가입 로직 구현
+- 기타 코드 설명
+  - @RequestBody : 클라이언트가 보낸 HTTP 요청 본문(body)를 객체로 변환해주는 어노테이션
+  - ResponseEntity : Spring 프레임워크에서 HTTP Response의 본문(body), 상태 코드(status code), 헤더(header)등을 포함하는 클래스     
+```java
+@RestController
+public class MemberController {
+    @Autowired
+    private MemberService memberService;
+        
+    // POST , "/signup"의 요청을 처리
+    @PostMapping("/signup")
+    public ResponseEntity<String>  signup(
+        @RequestBody Member member
+    ){
+        try{
+            memberService.signUp(member);
+        }catch(Exception e){
+            return ResponseEntity.badRequest().body(e.getMessage());
+        }
+        return ResponseEntity.ok("회원가입 성공");
+    }
+}
+```
+## 2.2 Service
 
-## 3.2 결과 값 return
+## 3.2 Mapper

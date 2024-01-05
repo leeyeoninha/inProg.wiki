@@ -197,11 +197,11 @@ https://github.com/leeyeoninha/inProg/assets/30648191/fa7e5cc6-fb6f-44ea-95db-58
 
 
 
-## 2.1-회원가입 폼 생성
-
-## 2.2-SignUp.vue
+## 2.1-SignUp.vue
 
 - 회원가입 페이지(SignUp.vue) 작성
+
+
 - 회원가입 데이터 입력
 - 회원가입 버튼 클릭시 데이터 유효성 검증 처리
 - 회원가입 결과 표현

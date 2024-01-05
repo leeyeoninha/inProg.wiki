@@ -301,7 +301,7 @@ export default {
 
 # 2-Backend
 
-## 2.1-Controller
+## 2.1-MemberController.java 생성
 - 컨트롤러는 사용자의 요청을 받아 처리
 - 클라이언트에서 들어오는 요청을 알맞은 서비스 메소드에 연결
 - 서비스에서 처리된 결과를 클라이언트에게 반환
@@ -329,6 +329,43 @@ public class MemberController {
     }
 }
 ```
-## 2.2 Service
+## 2.2 MemberService 수정
+- 서비스는 비즈니스 로직을 수행하는 역할을 합니다.
+ - ID 중복 체크
+ - 회원 정보 등록
+```java
+    public Member signUp(Member member) throws Exception{
+        // ID 중복 확인
+        Member searchMember = memberMapper.getMemberById(member.getId());
 
-## 3.2 Mapper
+        if( searchMember != null ){
+            throw new DuplicateKeyException("중복된 ID가 존재합니다.");
+        }
+        // Member insert Mapper와 연결
+        memberMapper.insert(member);
+        return member;
+    }
+```
+## 3.2 MemberMapper.java, memberMapper.xml
+- memberMapper.xml의 SQL와 연결
+```java
+// MemberMapper.java
+public Member getMemberById(String id);
+public int insert(Member member);
+```
+
+- getMemberById : ID로 member 조회
+- insert : member insert 쿼리
+```java
+<select id="getMemberById" resultType="com.inha.demo.member.dto.Member">
+        select * from member where id = #{id}
+    </select>
+    <insert id="insert">
+        INSERT INTO member(
+            id,passwd,name,age,email
+        ) 
+        values(
+            #{id},#{passwd},#{name},#{age},#{email}
+        )
+    </insert>
+```

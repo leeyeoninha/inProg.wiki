@@ -199,9 +199,105 @@ https://github.com/leeyeoninha/inProg/assets/30648191/fa7e5cc6-fb6f-44ea-95db-58
 
 ## 2.1-회원가입 폼 생성
 
-## 2.2-폼 데이터 전송
+## 2.2-SignUp.vue
 
-## 2.3-결과 표현
+- 회원가입 페이지(SignUp.vue) 작성
+- 회원가입 데이터 입력
+- 회원가입 버튼 클릭시 데이터 유효성 검증 처리
+- 회원가입 결과 표현
+```js
+<template>
+  <div>
+    <h2>회원가입</h2>
+    <table>
+      <tr>
+        <th>아이디</th>
+        <th><input type="text" v-model="id"></th>
+      </tr>
+      <tr>
+        <th>패스워드</th>
+        <th><input type="password" v-model="passwd"></th>
+      </tr>
+      <tr>
+        <th>패스워드 확인</th>
+        <th><input type="password" v-model="passwd_chk"></th>
+      </tr>
+      <tr>
+        <th>이름</th>
+        <th><input type="text" v-model="name"></th>
+      </tr>
+      <tr>
+        <th>나이</th>
+        <th><input type="number" v-model="age"></th>
+      </tr>
+      <tr>
+        <th>이메일</th>
+        <th><input type="email" v-model="email"></th>
+      </tr>
+    </table>
+    <button @click="signUp">회원가입</button>
+    <button @click="goHome">홈으로</button>
+  </div>
+</template>
+
+<script>
+import axios from 'axios';
+
+export default {
+  name: 'SignUp',
+  data() {
+    // vue 인스턴스에서 사용할 데이터 정의한다.
+    return {
+      id: '',
+      passwd: '',
+      passwd_chk:'',
+      name: '',
+      age: null,
+      email: ''
+    };
+  },
+  methods: {
+    async signUp() {
+      // 패스워드 검증
+      if( this.passwd != this.passwd_chk){
+        alert("패스워드가 일치하지 않습니다.");
+        return false;
+      }
+      // 나이 검증
+      if( this.age <= 0){
+        alert("나이를 확인해주세요");
+        return false;
+      }
+
+      const userData = {
+        id: this.id,
+        passwd: this.passwd,
+        name: this.name,
+        age: this.age,
+        email: this.email
+      };
+      
+      try {
+        // 입력된 데이터 전송
+        const response = await axios.post('http://localhost:8080/signup', userData );
+
+        // 성공시 결과 표현
+        alert(response.data);
+        this.goHome();
+        
+      }catch (error){
+        // 실패시 결과 표현
+        alert( error.response.data );
+      }
+    },
+    goHome() {
+      this.$router.push('/');
+    }
+  },
+};
+</script>
+
+```
 
 # 2-Backend
 

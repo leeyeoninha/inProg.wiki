@@ -138,6 +138,140 @@ mybatis.configuration.map-underscore-to-camel-case: true
     </select>
 </mapper>
 ```
+- namespace는 추후 작성할 DAO의 경로와 파일명
+- select 태그의 id는 추후 작성할 DAO의 메서드명
+- select 태그의 resultType은 추후 작성할 DTO이며 해당 SQL의 리턴 타입을 의미한다.
+
+
+## 2.4-dto 작성
+
+DTO : DTO(Data Transfer Object)란 계층간 데이터 교환을 위해 사용하는 객체(Java Beans)이다
+
+```java
+
+public class Member {
+    private String id;
+    private String passwd;
+    private String name;
+    private int age;
+    private String email;
+    private LocalDateTime signuptime;
+    
+    public String getId() {
+        return id;
+    }
+    public void setId(String id) {
+        this.id = id;
+    }
+    public String getPasswd() {
+        return passwd;
+    }
+    public void setPasswd(String passwd) {
+        this.passwd = passwd;
+    }
+    public String getName() {
+        return name;
+    }
+    public void setName(String name) {
+        this.name = name;
+    }
+    public int getAge() {
+        return age;
+    }
+    public void setAge(int age) {
+        this.age = age;
+    }
+    public String getEmail() {
+        return email;
+    }
+    public void setEmail(String email) {
+        this.email = email;
+    }
+    public LocalDateTime getSignuptime() {
+        return signuptime;
+    }
+    public void setSignuptime(LocalDateTime signuptime) {
+        this.signuptime = signuptime;
+    }
+
+
+    /* 
+
+      # VSCODE에서 제공하는 Getter, Setter 쉽게 생성하기
+      1.마우스 오른쪽 클릭
+      2.source actions... 선택
+      3.Generate Getter, Setter 선택
+     */
+    
+    
+}
+
+```
+- Getter : 클래스의 특정 필드의 값을 가져오는 역할을 하는 메서드
+- Setter : 클래스의 특정 필드의 값을 설정하는 역할을 하는 메서드
+- VSCODE에서는 Getter,Setter를 자동으로 생성 기능을 제공한다.
+   - 마우스 오른족 클릭 -> source action...선택 -> Generate Getter, Setter 선택
+
+### 2.5-DAO 작성
+DAO : DAO는 데이터 액세스 객체(Data Access Object)를 의미하며, DAO는 데이터베이스나 다른 영속성 저장소와의 상호작용을 담당하는 계층이다.
+
+```java
+package com.inha.demo.member.dao; // 해당 파일 위치
+import com.inha.demo.member.dto.Member;
+import org.apache.ibatis.annotations.Mapper;
+
+@Mapper
+public interface MemberMapper {
+    public Member getMemberByName(String name);
+}
+```
+
+### 2.6-service 작성
+스프링에서 service는 주로 비즈니스 로직을 처리하는 계층이다.
+
+```java
+@Service
+public class MemberService{
+    @Autowired
+    private MemberMapper memberMapper;
+    public Member getMember(String name) throws NoSuchElementException{
+        Member member = memberMapper.getMemberByName(name); // 멤버 조회
+
+        if( member == null ){
+            // 조회된 멤버가 없을 경우 예외 발생
+            throw new NoSuchElementException("Not Found Member");
+        }
+        return member;
+    }
+}
+```
+
+
+### 2.7-controller 작성
+스프링에서 컨트롤러(Controller)는 사용자의 요청을 처리하고, 응답을 반환하는 역할을 담당한다.
+```java
+@RestController
+public class MainController {
+
+    @Autowired
+    private MemberService memberService;
+    
+    // API 호출 방법 : 브라우저 주소창에 http://localhost:8080/hello?name=홍길동
+    @GetMapping("/hello")
+    public String sayHellow(@RequestParam("name") String name){
+        Member member;
+        String result;
+        try{
+            member = memberService.getMember(name);
+            result = "Hellow! My Name is " + member.getName() + " " + member.getAge()+" years old";
+        }catch(NoSuchElementException e){
+            //예외가 발생했을경우 응답할 에러 메세지 설정
+            result = "Member Data가 없습니다.";
+        }
+        return result;
+    }
+}
+```
 
 # 3-기타 코드 설명
 ## 3.1-Backend

@@ -1,8 +1,8 @@
 # 1-Database install 
 
 Mysql은 
-- 로컬 환경에 직접설치 
-- Docker Container를 이용한 설치 
+- 로컬 환경에 직접설치 -> 1.1
+- Docker Container를 이용한 설치 -> 1.2
 2가지 방법 중 선택
 
 ## 1.1-MYSQL 직접 설치
@@ -60,7 +60,9 @@ root@dc557b92f573:/# mysql -u root -p
 Enter password: 
 ```
 
-## 1.2.4-Mysql database, user 생성 및 접속
+## 1.3-Database, User, Sample Table 생성
+
+### 1.3.1-Mysql database, user 생성 및 접속
 ```bash
 # database 생성
 CREATE DATABASE my_database default CHARACTER SET UTF8; 
@@ -70,7 +72,7 @@ SHOW DATABASES; # > #은 mysql에서 주석 입니다.
 USE my_database
 ```
 
-## 1.3-Sampel Table 생성& 확인
+## 1.3.2-Sampel Table 생성& 확인
 ```bash
 #Sample Table
 CREATE TABLE IF NOT EXISTS member (

@@ -84,8 +84,7 @@ CREATE TABLE IF NOT EXISTS member (
     email VARCHAR(50),
     signuptime TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
-
-INSERT INTO member(id,passwd,name,age,email) values('lee93','qwer1234','홍길동',24,'lee93@naver.com');
+INSERT INTO member(id,passwd,name,age,email) values('id93','pwd1234','lee',24,'lee93@naver.com');
 
 # 확인
 select * from member;

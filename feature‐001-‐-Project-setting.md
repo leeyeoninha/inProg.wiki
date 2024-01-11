@@ -23,6 +23,13 @@ vscode에서 실행 가능하도록 플러그인을 설치한다.
 - 설치된 파일 실행
 - vscode reload
 
+- 설치 확인
+```bash
+# cmd에서 명령어 실행
+java -version
+```
+![image](https://github.com/leeyeoninha/inProg/assets/30648191/e620f021-aa6f-4f85-98eb-5903d0eb9f02)
+
 
 ## 1.4-Project Run
 - DemoApplication의 run 버튼으로 실행

@@ -1,3 +1,5 @@
+
+
 # 1-Spring Boot 프로젝트 생성
 
 ## 1.1-Create Spring Boot Project
@@ -184,5 +186,8 @@ npm install axios
 # 4-결과
 
 https://github.com/leeyeoninha/inProg/assets/30648191/e50bf0ec-3e9b-4052-b0ad-23530b1126c2
+
+# 5-참고 PPT 
+[Project Setting.pptx](https://github.com/leeyeoninha/inProg/files/13899286/Project.Setting.pptx)
 
 

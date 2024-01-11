@@ -2,7 +2,7 @@
 
 ## 1.1-Create Spring Boot Project
 - [https://start.spring.io/](https://start.spring.io/) 에서 스프링부트 프로젝트를 생성한다.
-- ADD DEPENDENCIES에서 필요한 의존성을 주가한다.
+- ADD DEPENDENCIES에서 필요한 의존성을 추가한다.
    * DEPENDENCIES : Spring Web 추가
 - GENERATE
 <img width="1264" alt="스크린샷 2024-01-11 오후 3 32 39" src="https://github.com/leeyeoninha/inProg/assets/30648191/28740962-0f60-4552-ab4a-43b4f882c61d">

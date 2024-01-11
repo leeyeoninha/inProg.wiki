@@ -6,7 +6,10 @@
    * DEPENDENCIES : Spring Web 추가
 - GENERATE
 <img width="1264" alt="스크린샷 2024-01-11 오후 3 32 39" src="https://github.com/leeyeoninha/inProg/assets/30648191/28740962-0f60-4552-ab4a-43b4f882c61d">
+
 - build.gradle에서 version 변경 : 2.6.4
+
+
 <img width="489" alt="스크린샷 2024-01-11 오후 3 34 22" src="https://github.com/leeyeoninha/inProg/assets/30648191/5df2bf2a-4a8a-4a60-a85d-e39e9a313919">
 
 

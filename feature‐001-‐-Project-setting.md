@@ -9,12 +9,6 @@
 - GENERATE
 <img width="1264" alt="스크린샷 2024-01-11 오후 3 32 39" src="https://github.com/leeyeoninha/inProg/assets/30648191/28740962-0f60-4552-ab4a-43b4f882c61d">
 
-- build.gradle에서 version 변경 : 2.6.4
-
-
-<img width="489" alt="스크린샷 2024-01-11 오후 3 34 22" src="https://github.com/leeyeoninha/inProg/assets/30648191/5df2bf2a-4a8a-4a60-a85d-e39e9a313919">
-
-
 
 ## 1.2-플러그인 설치
 vscode에서 실행 가능하도록 플러그인을 설치한다.
@@ -53,12 +47,12 @@ Vue.js를 생성하고 관리하는 명령형 도구
 npm install -g @vue/cli
 ```
 ## 2.3-Vue Project 생성
-vue project 생성후 버전 2 선택
+vue project 생성후 버전 3 선택
 
 ```bash
 vue create my-app
 ```
-Vue version : Vue 2
+Vue version : Vue 3
 
 * vue: 이 시스템에서 스크립트를 실행 할 수 없으므로... 오류 발생시 cmd를 관리자 모드로 실행 후 명령어 입력
 

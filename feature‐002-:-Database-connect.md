@@ -265,7 +265,7 @@ public class MainController {
         String result;
         try{
             member = memberService.getMember(name);
-            result = "Hellow! My Name is " + member.getName() + " " + member.getAge()+" years old";
+            result = "Hellow! 저는 " + member.getName() + "입니다. " + member.getAge()+"살 입니다.";
         }catch(NoSuchElementException e){
             //예외가 발생했을경우 응답할 에러 메세지 설정
             result = "Member Data가 없습니다.";
@@ -299,7 +299,9 @@ public class MainController {
 
 # 4-결과 확인
 
-https://github.com/leeyeoninha/inProg/assets/30648191/5f861203-c0e9-4535-869f-4508218f245b
+
+
+https://github.com/leeyeoninha/inProg/assets/30648191/da5c1697-a0ee-4d06-8984-b9fe17f02194
 
 
 

@@ -299,5 +299,7 @@ public class MainController {
 
 # 4-결과 확인
 
-Uploading 화면 기록 2024-01-12 오전 12.47.58.mov…
+https://github.com/leeyeoninha/inProg/assets/30648191/5f861203-c0e9-4535-869f-4508218f245b
+
+
 

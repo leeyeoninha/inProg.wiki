@@ -93,7 +93,10 @@ select * from member;
 
 # 2-SpringBoot 데이터베이스 연결 설정
 ## 2.1-의존성 추가
-- Mysql, Mybatis를 사용하기 위한 의존성을 추가한다.
+
+- SpringBoot에서 데이터베이스 연결을 위한 의존성을 추가한다. 
+   - mybatis : 데이터베이스와 자바 객체 간의 매핑을 쉽게 처리 할 수 있도록 도와주며, SQL쿼리를 XML 파일이나 어노테이션을 통해 작성하고 실행 가능한 데이터 매핑 프레임워크
+   - mysql-connector-j : MySQL 데이터베이스와 Java언어 간의 연결을 제공하는 공식 JDBC 드라이버
 
 ```bash
 # build.gradle에 추가

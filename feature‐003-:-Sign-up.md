@@ -4,42 +4,38 @@
 라우터(Router)는 Vue.js 애플리케이션에서 페이지 간의 전환과 관련된 기능을 제공하는것으로 Vue.JS에는 Vue Router라는 공식 라이브러리가 존재한다.
 
 ### 1.1.1-라우터 설치
-현재 Vue(v2.6.14)와 호환되는 vue-router(v3) 패키지를 설치한다.
+vue-router 패키지를 설치 한다.
 ```bash
-npm install --save vue-router@3
+npm install --save vue-router
 ```
 
 ### 1.1.2-router.js
 main.js와 같은 위치에 router.js를 생성&구현 한다.
 ```js
-import Vue from 'vue';
-import VueRouter from 'vue-router';
-
+import { createRouter, createWebHistory } from 'vue-router';
 import Home from './components/Home.vue';
 import SignUp from './components/SignUp.vue';
-
-// Vue Router 플러그인을 사용하도록 Vue에 알리기
-Vue.use(VueRouter);
 
 const routes = [
   {
     path: '/',
+    name: 'Home',
     component: Home
   },
   {
     path: '/signup',
+    name: 'SignUp',
     component: SignUp
   },
 ];
 
-// 라우터 인스턴스 생성
-const router = new VueRouter({
-  mode: "history", 
-  routes,
+const router = createRouter({
+  history: createWebHistory(),
+  routes
 });
 
-export default router;
 
+export default router;
 ```
 - '/' URL은 Home 컴포넌트가 랜더링된다.
 - '/signup' URL은 SignUP 컴포넌트가 랜더링된다.
@@ -47,16 +43,14 @@ export default router;
 ### 1.1.3-main.js 수정
 앞서 생성한 router.js를 import하여 등록한다.
 ```js
-import Vue from "vue";
+
 import App from "./App.vue";
+import { createApp } from 'vue'
 import router from "./router"; //추가
 
-Vue.config.productionTip = false;
-
-new Vue({
-  router, //추가
-  render: (h) => h(App),
-}).$mount("#app");
+const app = createApp(App)
+app.use(router);
+app.mount('#app')
 ```
 ### 1.1.4-App.vue 수정
 - router-view는 Vue Router에서 사용되는 특별한 컴포넌트다. 컴포넌트는 라우터가 현재 URL에 해당하는 컴포넌트를 렌더링할 때 해당 위치에 컴포넌트를 표시하는 역할을 한다.
@@ -66,6 +60,7 @@ new Vue({
     <router-view></router-view>
   </div>
 </template>
+
 
 <script>
 export default {

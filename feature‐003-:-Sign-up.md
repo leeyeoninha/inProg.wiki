@@ -302,21 +302,30 @@ export default {
   - @RequestBody : 클라이언트가 보낸 HTTP 요청 본문(body)를 객체로 변환해주는 어노테이션
   - ResponseEntity : Spring 프레임워크에서 HTTP Response의 본문(body), 상태 코드(status code), 헤더(header)등을 포함하는 클래스     
 ```java
+// @RestController 어노테이션을 사용하여 이 클래스가 RESTful 웹 서비스의 컨트롤러임을 지정합니다.
 @RestController
 public class MemberController {
+
+    // @Autowired 어노테이션을 사용하여 MemberService 타입의 빈(Bean)을 자동으로 주입(inject) 받습니다.
     @Autowired
     private MemberService memberService;
         
-    // POST , "/signup"의 요청을 처리
+    // HTTP POST 요청을 "/signup" URL로 받아들이는 메소드를 정의합니다.
     @PostMapping("/signup")
     public ResponseEntity<String>  signup(
+        // @RequestBody 어노테이션을 사용하여 클라이언트가 보낸 HTTP 요청 본문을 Member 객체로 변환합니다.
         @RequestBody Member member
     ){
         try{
+            // memberService의 signUp 메소드를 호출하여 회원가입 로직을 수행합니다.
+            // 만약 회원가입 과정에서 문제가 발생하면 Exception을 던집니다.
             memberService.signUp(member);
-        }catch(Exception e){
+        }catch(DuplicateKeyException e){
+            // 회원가입 과정에서 DuplicateKeyException이 발생하면, HTTP 상태 코드 400(Bad Request)와 함께
+            // Exception 메시지를 본문으로 하는 응답을 반환합니다.
             return ResponseEntity.badRequest().body(e.getMessage());
         }
+        // 회원가입이 성공적으로 이루어지면, HTTP 상태 코드 200(OK)와 함께 "회원가입 성공" 메시지를 본문으로 하는 응답을 반환합니다.
         return ResponseEntity.ok("회원가입 성공");
     }
 }
@@ -326,15 +335,17 @@ public class MemberController {
  - ID 중복 체크
  - 회원 정보 등록
 ```java
-    public Member signUp(Member member) throws Exception{
-        // ID 중복 확인
+    public Member signUp(Member member) throws DuplicateKeyException{
+        // member.getId()을 통해 받아온 ID로 기존 멤버를 검색합니다. 이를 통해 ID의 중복 여부를 확인합니다.
         Member searchMember = memberMapper.getMemberById(member.getId());
-
+    
+        // 만약 검색한 멤버가 이미 존재한다면, 중복된 ID가 있다는 의미이므로 DuplicateKeyException을 던집니다.
         if( searchMember != null ){
             throw new DuplicateKeyException("중복된 ID가 존재합니다.");
         }
-        // Member insert Mapper와 연결
+        // ID가 중복되지 않은 경우, memberMapper의 insert 메소드를 호출하여 새 멤버를 데이터베이스에 추가합니다.
         memberMapper.insert(member);
+        // 새로 회원가입된 멤버 정보를 반환합니다.
         return member;
     }
 ```

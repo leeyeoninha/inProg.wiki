@@ -46,7 +46,7 @@ NodeJS를 설치하면 NPM(Node Package Manager)라는 패키지 관리자도 �
 NPM을 통해 Vue.js, Vue CLI등 필요한 라이브러리, 패키지 를 쉽게 설치 가능합니다.
 
 ## 2.2-vue/cli 설치
-Vue.js를 생성하고 관리하는 명령행 도구
+Vue.js를 생성하고 관리하는 명령형 도구
 ```bash
 npm install -g @vue/cli
 ```

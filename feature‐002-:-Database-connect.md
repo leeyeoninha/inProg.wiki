@@ -98,8 +98,8 @@ select * from member;
 implementation 'org.springframework.boot:spring-boot-starter'
 
 // Mybatis 사용
-implementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter:2.3.1'
-testImplementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter-test:2.3.1'
+implementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter:3.0.3'
+implementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter-test:3.0.3'
 
 // Mysql connect
 runtimeOnly 'com.mysql:mysql-connector-j'

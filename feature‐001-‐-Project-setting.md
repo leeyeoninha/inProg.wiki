@@ -157,7 +157,7 @@ axios는 자바스크립트에서 사용되는 HTTP 클라이언트 라이브러
 npm install axios
 ```
 
-
+- axios 사용 방법
 ```javascript
 // axios 라이브러리를 사용하여 HTTP GET 요청을 보내고 응답을 처리하는 코드
  axios.get(`http://localhost:8080/hello?name=${this.name}`)

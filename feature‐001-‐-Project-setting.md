@@ -181,3 +181,6 @@ npm install axios
 </template>
 ```
 
+### 3.2.3-결과
+![image](https://github.com/leeyeoninha/inProg/assets/30648191/55a9cd0e-93a3-4120-8992-4c9fbc2ab2bb)
+

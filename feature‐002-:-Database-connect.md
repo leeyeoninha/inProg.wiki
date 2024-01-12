@@ -194,14 +194,11 @@ public class Member {
 DAO : DAO는 데이터 액세스 객체(Data Access Object)를 의미하며, DAO는 데이터베이스나 다른 영속성 저장소와의 상호작용을 담당하는 계층이다.
 
 ```java
-package com.inha.demo.member.dao;
-import com.inha.demo.member.dto.Member;
-import org.apache.ibatis.annotations.Mapper;
-
-@Mapper
+@Mapper // Mybatis의 데이터 베이스와의 연동을 위한 인터페이스에 지정하며 SQL 매핑파일(XML)과 매핑 작업을 처리한다.
 public interface MemberMapper {
     public Member getMemberByName(String name);
 }
+
 ```
 
 
@@ -209,16 +206,21 @@ public interface MemberMapper {
 - SQL 쿼리를 사용하여 데이터베이스와 어플리케이션 사이의 데이터를 매핑한다.
 - /resources/mappers/memberMapper.xml의 필요 SQL 작성
 ```bash
+
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
 
-<!-- name space 는 Mapper.java 위치 -->
-<mapper namespace="com.inha.demo.member.mapper.MemberMapper">
-     <!-- resultType : 리턴 타입을 의미 -->
-     <select id="getMemberByName" resultType="com.inha.demo.member.dto.Member">
-         select * from member where name = #{name}
-     </select>
+
+<!-- namespace 는 @Mapper 어노테이션이 붙은 클래스로 매핑합니다.-->
+<mapper namespace="com.inha.demo.member.dao.MemberMapper">
+    <!-- 
+        id 는 Mapper 클래스의 메서드의 명으로 매핑합니다.
+        resultType는 return Type을 의미하며 Member 객체와 매핑합니다.
+    -->
+    <select id="getMemberByName" resultType="com.inha.demo.member.dto.Member">
+        select * from member where name = #{name}
+    </select>
 </mapper>
 ```
 - namespace는 추후 작성할 DAO의 경로와 파일명
@@ -232,42 +234,53 @@ public interface MemberMapper {
 스프링에서 service는 주로 비즈니스 로직을 처리하는 계층이다.
 
 ```java
-@Service
+@Service // 비즈니스 로직을 처리(Service)를 처리하기 위한 클래스에 설정합니다.
 public class MemberService{
-    @Autowired
+
+    @Autowired //MemberMapper 인스턴스를 주입받기 위해 사용됩니다.
     private MemberMapper memberMapper;
+
+    /**
+     * 주어진 이름으로 회원 정보를 조회합니다.
+     * @param name 회원 이름
+     * @return 조회된 회원 정보
+     * @throws NoSuchElementException 회원 정보가 없을 경우 예외 발생
+     */
     public Member getMember(String name) throws NoSuchElementException{
-        Member member = memberMapper.getMemberByName(name); // 멤버 조회
+        Member member = memberMapper.getMemberByName(name);
 
         if( member == null ){
-            // 조회된 멤버가 없을 경우 예외 발생
+            // 조회된 member가 없을 경우 NoSuchElementException 예외를 던집니다.
             throw new NoSuchElementException("Not Found Member");
         }
         return member;
     }
+    
 }
+
 ```
 
 
 ## 2.7-controller 작성
 스프링에서 컨트롤러(Controller)는 사용자의 요청을 처리하고, 응답을 반환하는 역할을 담당한다.
 ```java
-@RestController
+@RestController //이 클래스가 RESTful API를 처리하는 컨트롤러임을 나타냅니다.
 public class MainController {
 
-    @Autowired
+    @Autowired //MemberService 인스턴스를 주입받기 위해 사용됩니다.
     private MemberService memberService;
     
     // API 호출 방법 : 브라우저 주소창에 http://localhost:8080/hello?name=홍길동
     @GetMapping("/hello")
     public String sayHellow(@RequestParam("name") String name){
+        // @RequestParam("name") : 요청 파라미터 중 name 값을 가져오는 어노테이션입니다.
         Member member;
         String result;
         try{
             member = memberService.getMember(name);
             result = "Hellow! 저는 " + member.getName() + "입니다. " + member.getAge()+"살 입니다.";
         }catch(NoSuchElementException e){
-            //예외가 발생했을경우 응답할 에러 메세지 설정
+            // Member 정보가 없을경우 에러 메세지 정의
             result = "Member Data가 없습니다.";
         }
         return result;

@@ -1,4 +1,6 @@
+# 0-참고
 # 1-Database install 
+[Database_connect.pptx](https://github.com/leeyeoninha/inProg/files/13920729/Database_connect.pptx)
 
 Mysql은 설치 방법은
 - 로컬 환경에 직접설치 -> 1.1 참고

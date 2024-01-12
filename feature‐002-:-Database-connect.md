@@ -111,18 +111,20 @@ runtimeOnly 'com.mysql:mysql-connector-j'
 ```
 
 ## 2.2-Database 연결 설정
-application.properties의 Database관련 정보, Mybatis 설정 필요
+- application.properties의 Database 정보, Mybatis 설정 추가
+
+
 ```bash
 # Database Connect
-spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
-spring.datasource.url=jdbc:mysql://localhost:3306/my_database?serverTimezone=UTC&characterEncoding=UTF-8
-spring.datasource.username=root
-spring.datasource.password=1234
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver # Driver name
+spring.datasource.url=jdbc:mysql://localhost:3306/my_database?serverTimezone=UTC&characterEncoding=UTF-8 # DB URL
+spring.datasource.username=root # DB 유저 ID
+spring.datasource.password=1234 # DB 유저 PWD
 
 
 # Mybatis
-mybatis.mapper-locations: classpath:mappers/*.xml
-mybatis.configuration.map-underscore-to-camel-case: true
+mybatis.mapper-locations: classpath:mappers/*.xml # mapper.xml 위치
+mybatis.configuration.map-underscore-to-camel-case: true # 언더바를 camel case로 변환하는 옵션
 ```
 
 

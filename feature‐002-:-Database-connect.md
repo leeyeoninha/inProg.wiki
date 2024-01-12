@@ -125,27 +125,8 @@ mybatis.mapper-locations: classpath:mappers/*.xml
 mybatis.configuration.map-underscore-to-camel-case: true
 ```
 
-## 2.3-Mapper 작성
-/resources/mappers/memberMapper.xml의 필요 SQL 작성
-```bash
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
-        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
 
-        <!-- name space 는 Mapper.java 위치 -->
-<mapper namespace="com.inha.demo.member.mapper.MemberMapper">
-    <!-- resultType : 리턴 타입을 의미 -->
-    <select id="getMemberByName" resultType="com.inha.demo.member.dto.Member">
-        select * from member where name = #{name}
-    </select>
-</mapper>
-```
-- namespace는 추후 작성할 DAO의 경로와 파일명
-- select 태그의 id는 추후 작성할 DAO의 메서드명
-- select 태그의 resultType은 추후 작성할 DTO이며 해당 SQL의 리턴 타입을 의미한다.
-
-
-## 2.4-dto 작성
+## 2.3-dto 작성
 
 DTO : DTO(Data Transfer Object)란 계층간 데이터 교환을 위해 사용하는 객체(Java Beans)이다
 
@@ -203,11 +184,13 @@ public class Member {
 - VSCODE에서는 Getter,Setter를 **자동으로 생성 기능**을 제공한다.
    - 마우스 오른족 클릭 -> source action...선택 -> Generate Getter, Setter 선택
 
-### 2.5-DAO 작성
+
+
+### 2.4-DAO 작성
 DAO : DAO는 데이터 액세스 객체(Data Access Object)를 의미하며, DAO는 데이터베이스나 다른 영속성 저장소와의 상호작용을 담당하는 계층이다.
 
 ```java
-package com.inha.demo.member.dao; // 해당 파일 위치
+package com.inha.demo.member.dao;
 import com.inha.demo.member.dto.Member;
 import org.apache.ibatis.annotations.Mapper;
 
@@ -216,6 +199,30 @@ public interface MemberMapper {
     public Member getMemberByName(String name);
 }
 ```
+
+
+## 2.5-Mapper 작성
+- SQL 쿼리를 사용하여 데이터베이스와 어플리케이션 사이의 데이터를 매핑한다.
+- /resources/mappers/memberMapper.xml의 필요 SQL 작성
+```bash
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<!-- name space 는 Mapper.java 위치 -->
+<mapper namespace="com.inha.demo.member.mapper.MemberMapper">
+     <!-- resultType : 리턴 타입을 의미 -->
+     <select id="getMemberByName" resultType="com.inha.demo.member.dto.Member">
+         select * from member where name = #{name}
+     </select>
+</mapper>
+```
+- namespace는 추후 작성할 DAO의 경로와 파일명
+- select 태그의 id는 추후 작성할 DAO의 메서드명
+- select 태그의 resultType은 DTO로 정의하며 해당 SQL의 리턴 타입을 의미한다.
+
+
+
 
 ### 2.6-service 작성
 스프링에서 service는 주로 비즈니스 로직을 처리하는 계층이다.

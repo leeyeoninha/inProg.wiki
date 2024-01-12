@@ -195,23 +195,12 @@ public class Member {
     public void setSignuptime(LocalDateTime signuptime) {
         this.signuptime = signuptime;
     }
-
-
-    /* 
-
-      # VSCODE에서 제공하는 Getter, Setter 쉽게 생성하기
-      1.마우스 오른쪽 클릭
-      2.source actions... 선택
-      3.Generate Getter, Setter 선택
-     */
-    
-    
 }
 
 ```
 - Getter : 클래스의 특정 필드의 값을 가져오는 역할을 하는 메서드
 - Setter : 클래스의 특정 필드의 값을 설정하는 역할을 하는 메서드
-- VSCODE에서는 Getter,Setter를 자동으로 생성 기능을 제공한다.
+- VSCODE에서는 Getter,Setter를 **자동으로 생성 기능**을 제공한다.
    - 마우스 오른족 클릭 -> source action...선택 -> Generate Getter, Setter 선택
 
 ### 2.5-DAO 작성

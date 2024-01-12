@@ -1,6 +1,10 @@
 # 1-로그인 화면 구현
 ## 1.1-로그인 화면
-지난번에 생성했던 Home.vue에 ID,비밀번호 입력 필드와 로그인 API 통신 함수를 구현한다.
+- 지난번에 생성했던 Home.vue에 ID,비밀번호 입력 필드와 로그인 API 통신 함수를 구현한다.
+   - ID,비밀번호를 입력 받는다.
+   - ID,비밀번호 미입력시 경고 메세지를 표출한다.
+   - 백앤드에게 로그인 요청/응답 받는다.
+   - 로그인 성공시 ID를 로컬 스토리지에 저장한다.
 
 ```js
 <template>
@@ -60,6 +64,10 @@ export default {
         const response = await axios.post('http://localhost:8080/signIn', userData );
         // 요청이 성공하면, 결과를 alert로 사용자에게 알립니다.
         alert(response.data);
+
+        // 성공하면 사용자의 아이디를 로컬 스토리지에 저장합니다.
+        localStorage.setItem('userId', this.id);
+
         // 성공하면 Main 화면으로 이동합니다.
         this.$router.push('/Main');
       }catch (error){
@@ -94,11 +102,13 @@ const routes = [
 ```
 
 ## 2.3-Main.vue
-간단한 Main.vue를 생성한다.
+- 간단한 Main.vue를 생성한다.
+   - 로컬스토리지에서 로그인한 ID를 가져와 보여준다.
 ```js
 <template>
   <div class="hello">
-    Hellow
+    <!-- 사용자의 아이디를 화면에 표시합니다. -->
+    <p>Hello, {{ name }}</p>
   </div>
 </template>
 
@@ -110,11 +120,13 @@ export default {
   data() {
     return {
       // 사용자 이름과 응답 메시지를 저장하는 변수
-      name : null,
-      msg: null,
+      name : null
     };
   },
-  
+  created() {
+    // 컴포넌트가 생성될 때 로컬 스토리지에서 아이디를 불러와 name에 저장합니다.
+    this.name = localStorage.getItem('userId');
+  },
   methods: {},
 }
 </script>
@@ -176,5 +188,7 @@ MemberController.java의 '/signIn' API를 처리하는 메서드를 추가한다
 # 4-결과
 
 
-https://github.com/leeyeoninha/inProg/assets/30648191/9b312474-0548-43dc-9123-ddca2389a952
+https://github.com/leeyeoninha/inProg/assets/30648191/97cf9fdf-cf7e-403b-ba1e-63e77ee8421c
+
+
 

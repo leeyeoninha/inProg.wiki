@@ -186,7 +186,7 @@ public class Member {
 
 
 
-### 2.4-DAO 작성
+## 2.4-DAO 작성
 DAO : DAO는 데이터 액세스 객체(Data Access Object)를 의미하며, DAO는 데이터베이스나 다른 영속성 저장소와의 상호작용을 담당하는 계층이다.
 
 ```java
@@ -224,7 +224,7 @@ public interface MemberMapper {
 
 
 
-### 2.6-service 작성
+## 2.6-service 작성
 스프링에서 service는 주로 비즈니스 로직을 처리하는 계층이다.
 
 ```java
@@ -245,7 +245,7 @@ public class MemberService{
 ```
 
 
-### 2.7-controller 작성
+## 2.7-controller 작성
 스프링에서 컨트롤러(Controller)는 사용자의 요청을 처리하고, 응답을 반환하는 역할을 담당한다.
 ```java
 @RestController

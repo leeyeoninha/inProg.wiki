@@ -2,19 +2,15 @@
 # 1-Database install 
 [Database_connect.pptx](https://github.com/leeyeoninha/inProg/files/13920729/Database_connect.pptx)
 
-Mysql은 설치 방법은
-- 로컬 환경에 직접설치 -> 1.1 참고
-
-## 1.2.3-Mysql Docker 컨테이너 접속
+## 1.1- Mysql 접속
 ```bash
-$ docker exec -it mysql-container bash
-root@dc557b92f573:/# mysql -u root -p
+# mysql -u root -p
 Enter password: 
 ```
 
-## 1.3-Database, User, Sample Table 생성
+## 1.2-Database, User, Sample Table 생성
 
-### 1.3.1-Mysql database, user 생성 및 접속
+### 1.2.1-Mysql database, user 생성 및 접속
 ```bash
 # database 생성
 CREATE DATABASE my_database default CHARACTER SET UTF8; 
@@ -24,7 +20,7 @@ SHOW DATABASES; # > #은 mysql에서 주석 입니다.
 USE my_database
 ```
 
-## 1.3.2-Sampel Table 생성& 확인
+## 1.2.2-Sampel Table 생성& 확인
 ```bash
 #Sample Table
 CREATE TABLE IF NOT EXISTS member (

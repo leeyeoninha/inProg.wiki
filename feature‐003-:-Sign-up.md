@@ -379,7 +379,7 @@ public int insert(Member member);
     </insert>
 ```
 
-# 3-테스트
+# 3-결과
 
 https://github.com/leeyeoninha/inProg/assets/30648191/30830df7-e52f-41c6-8ceb-bea0c766afc1
 

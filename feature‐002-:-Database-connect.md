@@ -10,7 +10,7 @@ Enter password:
 
 ## 1.2-Database, User, Sample Table 생성
 
-### 1.2.1-Mysql database, user 생성
+### 1.2.1-Mysql database 생성
 ```bash
 # database 생성
 CREATE DATABASE my_database default CHARACTER SET UTF8; 

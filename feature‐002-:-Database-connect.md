@@ -4,7 +4,7 @@
 
 ## 1.1- Mysql 접속
 ```bash
-# mysql -u root -p
+$ mysql -u root -p
 Enter password: 
 ```
 
@@ -16,13 +16,14 @@ Enter password:
 CREATE DATABASE my_database default CHARACTER SET UTF8; 
 
 # database 확인
-SHOW DATABASES; # > #은 mysql에서 주석 입니다.
+SHOW DATABASES;
+# my_database 사용, 접속
 USE my_database
 ```
 
 ## 1.2.2-Sampel Table 생성& 확인
 ```bash
-#Sample Table
+#Sample Member Table
 CREATE TABLE IF NOT EXISTS member (
     id VARCHAR(20) PRIMARY KEY,
     passwd VARCHAR(20),
@@ -31,9 +32,10 @@ CREATE TABLE IF NOT EXISTS member (
     email VARCHAR(50),
     signuptime TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+# Sample Data Insert
 INSERT INTO member(id,passwd,name,age,email) values('id93','pwd1234','lee',24,'lee93@naver.com');
 
-# 확인
+# insert 확인
 select * from member;
 ```
 

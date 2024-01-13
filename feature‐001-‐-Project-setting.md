@@ -6,10 +6,14 @@
 
 ## 1.1-Create Spring Boot Project
 - [https://start.spring.io/](https://start.spring.io/) 에서 스프링부트 프로젝트를 생성한다.
+- Spring Boot version : 3.2.1
+- Java vsersion : 17
 - ADD DEPENDENCIES에서 필요한 의존성을 추가한다.
    * DEPENDENCIES : Spring Web 추가
 - GENERATE
-<img width="1264" alt="스크린샷 2024-01-11 오후 3 32 39" src="https://github.com/leeyeoninha/inProg/assets/30648191/28740962-0f60-4552-ab4a-43b4f882c61d">
+
+<img width="442" alt="스크린샷 2024-01-13 오후 4 30 42" src="https://github.com/leeyeoninha/inProg/assets/30648191/98b86d41-b539-48bf-9d1a-01c82a2a0579">
+
 
 
 ## 1.2-플러그인 설치
@@ -62,6 +66,9 @@ NodeJS를 설치하면 NPM(Node Package Manager)라는 패키지 관리자도 �
 
 NPM을 통해 Vue.js, Vue CLI등 필요한 라이브러리, 패키지 를 쉽게 설치 가능합니다.
 
+<img width="499" alt="스크린샷 2024-01-13 오후 4 33 11" src="https://github.com/leeyeoninha/inProg/assets/30648191/6b15092e-a0de-4df6-a194-002a353b5fe9">
+
+
 ## 2.2-vue/cli 설치
 Vue.js를 생성하고 관리하는 명령형 도구
 ```bash
@@ -79,10 +86,9 @@ Vue version : Vue 3
 
 
 ## 2.4-플러그인 설치
-- Vue Language Features (Volar) 
+- Vue Language Features (Volar) 를 설치한다.
 
-
-
+![스크린샷 2024-01-13 오후 4 37 37](https://github.com/leeyeoninha/inProg/assets/30648191/9d5a55e2-50e3-4bb3-9665-2e530e8c719d)
 
 
 ## 2.5-Run Vue Project
@@ -185,7 +191,7 @@ npm install axios
           console.error(error);
         });
 ```
-### 3.2.2-HTML Sample Code 설명
+### 3.2.2-HTML Sample Code
 ```javascript
 <template>
   <div class="hello">
@@ -196,6 +202,63 @@ npm install axios
     <h1>{{ msg }}</h1>
   </div>
 </template>
+```
+
+### 3.2.3- 전체 코드
+```
+<template>
+  <div class="hello">
+    <input v-model="name" type="text" placeholder="Input Your Name">
+    <button v-on:click="fetchHello">Send</button>
+    <h1>{{ msg }}</h1>
+  </div>
+</template>
+
+
+<script>
+
+import axios from 'axios';
+
+export default {
+  name: 'HelloWorld',
+  data() {
+    return {
+      name : null,
+      msg: null,
+    };
+  },
+  
+  methods: {
+    fetchHello() {
+      axios.get(`http://localhost:8080/hello?name=${this.name}`)
+        .then(response => {
+          this.msg = response.data;
+        })
+        .catch(error => {
+          console.error(error);
+        });
+    },
+  },
+}
+</script>
+
+<!-- Add "scoped" attribute to limit CSS to this component only -->
+<style scoped>
+h3 {
+  margin: 40px 0 0;
+}
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+li {
+  display: inline-block;
+  margin: 0 10px;
+}
+a {
+  color: #42b983;
+}
+</style>
 ```
 
 # 4-결과

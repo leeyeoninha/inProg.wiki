@@ -4,57 +4,6 @@
 
 Mysql은 설치 방법은
 - 로컬 환경에 직접설치 -> 1.1 참고
-- Docker Container를 이용한 설치 -> 1.2 참고
-
-2가지 방법 중 선택하여 설치
-
-## 1.1-MYSQL 직접 설치
-[https://dev.mysql.com/downloads/installer/](https://dev.mysql.com/downloads/installer/)에서 버전에 맞는 Mysql을 직접 설치 한다.
-
-
-## 1.2-Docker 를 사용하여  Mysql 설치
-Docker는 컨테이너를 사용해 어플리케이션을 신속하게 구축, 테스트 및 배포할수 있는 소프트웨어 플랫폼이다.
-
-[Docker](https://www.docker.com/products/docker-desktop/)에서 os에 맞는 버전 설치한다.
-
-```bash
-# Docker version 확인
-$ docker -v
-```
-
-## 1.2.1- Mysql 이미지 pull
-
-```bash
-# Mysql 이미지 다운로드
-$ docker pull mysql
-
-# 이미지 확인
-$ docker images
-
-## Mysql Docker 컨테이너 생성 및 실행
-$ docker run --name mysql-container -e MYSQL_ROOT_PASSWORD=<password> -d -p 3306:3306 mysql:latest
-# ex) docker run --name mysql-container -e MYSQL_ROOT_PASSWORD=1234 -d -p 3306:3306 mysql:latest
-
-# 모든 컨테이너 확인
-$ docker ps -a
-
-# 실행중인 컨테이너 확인
-$ docker ps
-```
-
-
-
-## 1.2.2-Mysql Docker 컨테이너 중지/시작/재시작
-```bash
-# MySQL Docker 컨테이너 중지
-$ docker stop mysql-container
-
-# MySQL Docker 컨테이너 시작
-$ docker start mysql-container
-
-# MySQL Docker 컨테이너 재시작
-$ docker restart mysql-container
-```
 
 ## 1.2.3-Mysql Docker 컨테이너 접속
 ```bash

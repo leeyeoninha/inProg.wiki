@@ -139,13 +139,21 @@ export default {
 주요한 생명주기 훅은 다음과 같습니다:
 
 1.beforeCreate: Vue 인스턴스가 생성되고 데이터 관찰 및 이벤트 초기화 이전에 호출됩니다.
+
 2.created: Vue 인스턴스가 생성되고 데이터 관찰 및 이벤트 초기화 이후에 호출됩니다.
+
 3.beforeMount: Vue 인스턴스가 DOM에 마운트되기 전에 호출됩니다.
+
 4.mounted: Vue 인스턴스가 DOM에 마운트된 후에 호출됩니다.
+
 5.beforeUpdate: 데이터가 변경되어 DOM을 업데이트하기 전에 호출됩니다.
+
 6.updated: 데이터 변경으로 인해 DOM이 업데이트된 후에 호출됩니다.
+
 7.beforeDestroy: Vue 인스턴스가 파괴되기 전에 호출됩니다.
+
 8.destroyed: Vue 인스턴스가 파괴된 후에 호출됩니다.
+
 ![스크린샷 2024-01-13 오후 4 12 45](https://github.com/leeyeoninha/inProg/assets/30648191/50e01907-1e0d-4408-8724-cf4ca17e518c)
 
 # 2-백앤드 로직 구현

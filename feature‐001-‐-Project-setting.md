@@ -1,6 +1,6 @@
 # 0-참고 PPT 
+[Project.Setting.pptx](https://github.com/leeyeoninha/inProg/files/13927282/Project.Setting.pptx)
 
-[Project.Setting.pptx](https://github.com/leeyeoninha/inProg/files/13903834/Project.Setting.pptx)
 
 # 1-Spring Boot 프로젝트 생성
 

@@ -1,6 +1,6 @@
-# 0-참고
-# 1-Database install 
-[Database_connect.pptx](https://github.com/leeyeoninha/inProg/files/13920729/Database_connect.pptx)
+# 0-참고 PPT
+
+# 1-Database setting
 
 ## 1.1- Mysql 접속
 ```bash

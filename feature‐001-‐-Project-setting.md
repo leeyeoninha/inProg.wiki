@@ -15,8 +15,14 @@
 ## 1.2-플러그인 설치
 vscode에서 실행 가능하도록 플러그인을 설치한다.
 
+Side Menu Bar에서 Extensions 선택 -> 플러그인 검색으로 아래의 플러그인을 설치한다.
+
 - Spring Boot Extension Pack
 - Extension Pack For Java
+
+<img width="335" alt="스크린샷 2024-01-13 오후 4 17 30" src="https://github.com/leeyeoninha/inProg/assets/30648191/52268fcb-b094-4c40-bc8e-d038f51e72be">
+
+
 
 ## 1.3-Java 설치
 - ctrl + shift + p
@@ -35,7 +41,13 @@ java -version
 
 ## 1.4-Project Run
 - DemoApplication의 run 버튼으로 실행
+![image](https://github.com/leeyeoninha/inProg/assets/30648191/ef2a6359-0091-43ee-a70a-812bcd137606)
 
+* 만약 소스코드를 변경하여도 반영이 되지 않을 경우 해결 방법
+- 방법 1.  : ctrl+shift+p -> >clean java Language Server Workspace 실행 후 Run
+- 방법 2.  : Project EXPLORER의 build 폴더 삭제 후 Run
+
+<img width="332" alt="스크린샷 2024-01-13 오후 4 25 07 1" src="https://github.com/leeyeoninha/inProg/assets/30648191/e0c50ef0-ce9c-4c57-bdd3-609ed4530f69">
 
 
 --------------------------------------------------------

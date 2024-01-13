@@ -21,7 +21,7 @@ SHOW DATABASES;
 USE my_database
 ```
 
-## 1.2.2-Sampel Table 생성& 확인
+### 1.2.2-Sampel Table 생성& 확인
 ```bash
 #Sample Member Table
 CREATE TABLE IF NOT EXISTS member (

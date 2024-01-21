@@ -1,5 +1,6 @@
 # 0-참고 PPT
-[feature‐002.pptx](https://github.com/leeyeoninha/inProg/files/13928213/feature.002.pptx)
+[feature.002.pptx](https://github.com/leeyeoninha/inProg/files/14001687/feature.002.pptx)
+
 
 # 1-Database setting
 

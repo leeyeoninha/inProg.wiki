@@ -143,7 +143,7 @@ a {
 </style>
 ```
 
-# 1-결과
+# 2-결과
 
 https://github.com/leeyeoninha/inProg/assets/30648191/e50bf0ec-3e9b-4052-b0ad-23530b1126c2
 

@@ -1,0 +1,152 @@
+# 0-참고 PPT 
+[feature‐001.pptx](https://github.com/leeyeoninha/inProg/files/13946032/feature.001.pptx)
+
+
+--------------------------------------------------------
+
+# 1-Code description
+## 1.1-Backend
+### 1.1.1-WebConfig.java
+
+CORS(Cross-Origin Resource Sharing) 설정을 위한 것입니다.
+
+CORS 정책은 웹 페이지가 다른 도메인의 리소스에 접근하려 할 때, 
+
+보안상의 이유로 이를 제한하는 웹 브라우저의 기능입니다. 
+
+서로 다른 도메인 간에 리소스 공유를 허용하려면 서버에서 웹 브라우저에게 이를 허용한다는 정보를 전달해야 합니다.
+
+
+```java
+@Configuration
+public class WebConfig implements WebMvcConfigurer {
+
+    @Override
+    public void addCorsMappings(CorsRegistry registry) {
+        registry.addMapping("/**")
+                .allowedOrigins("http://localhost:3000") // Vue.js 서버 주소
+                .allowedMethods("*") // 허용할 HTTP 메소드 (GET, POST, PUT, DELETE 등)
+                .allowedHeaders("*") // 허용할 헤더
+                .allowCredentials(true)
+                .maxAge(3600); // 사전 전달 요청(Preflight request) 캐시 시간
+    }
+}
+```
+
+### 1.1.2-MainController.java
+- GET /hello API 요청을 처리하는 컨트롤러
+- Parameter로 name을 요청받아 Hello name으로 응답
+
+```java
+@RestController
+public class MainController {
+
+    @GetMapping("/hello")
+    public String sayHellow(@RequestParam("name") String name){
+        return "Hello "+name;
+    }
+}
+```
+- @RestController : Rest API 엔드 포인트를 처리하는 컨트롤러로 동작하도록 설정
+
+- @GetMapping : HTTP Get 요청을 특정 메소드와 매핑하며 Post요청에는 @PostMapping,Put요청에는 @PutMapping를 사용한다.
+- @RequestParam : 클라이언트로부터 전달받은 HTTP 요청 파라미터를 메소드의 인자로 사용하게 해준다.
+
+
+## 1.2-FrontEnd
+
+### 1.2.1-axios 패키지 설치
+axios는 자바스크립트에서 사용되는 HTTP 클라이언트 라이브러리입니다. 이 라이브러리를 사용하면 서버에 HTTP 요청을 보내고 응답을 받을 수 있습니다.
+```bash
+# axios install
+npm install axios
+```
+
+- axios 사용 방법
+```javascript
+// axios 라이브러리를 사용하여 HTTP GET 요청을 보내고 응답을 처리하는 코드
+ axios.get(`http://localhost:8080/hello?name=${this.name}`)
+        .then(response => {
+          this.msg = response.data;
+        })
+        .catch(error => {
+          console.error(error);
+        });
+```
+### 1.2.2-HTML Sample Code
+```javascript
+<template>
+  <div class="hello">
+    <input v-model="name" type="text" placeholder="Input Your Name">
+    // v-model 디렉티브는 양방향 데이터 바인딩을 구현하는데 사용됩니다
+    <button v-on:click="fetchHello">Send</button>
+    //v-on 디렉티브는 이벤트 처리를 위해 사용됩니다. 
+    <h1>{{ msg }}</h1>
+  </div>
+</template>
+```
+
+### 1.2.3- 전체 코드
+```
+<template>
+  <div class="hello">
+    <input v-model="name" type="text" placeholder="Input Your Name">
+    <button v-on:click="fetchHello">Send</button>
+    <h1>{{ msg }}</h1>
+  </div>
+</template>
+
+
+<script>
+
+import axios from 'axios';
+
+export default {
+  name: 'HelloWorld',
+  data() {
+    return {
+      name : null,
+      msg: null,
+    };
+  },
+  
+  methods: {
+    fetchHello() {
+      axios.get(`http://localhost:8080/hello?name=${this.name}`)
+        .then(response => {
+          this.msg = response.data;
+        })
+        .catch(error => {
+          console.error(error);
+        });
+    },
+  },
+}
+</script>
+
+<!-- Add "scoped" attribute to limit CSS to this component only -->
+<style scoped>
+h3 {
+  margin: 40px 0 0;
+}
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+li {
+  display: inline-block;
+  margin: 0 10px;
+}
+a {
+  color: #42b983;
+}
+</style>
+```
+
+# 1-결과
+
+https://github.com/leeyeoninha/inProg/assets/30648191/e50bf0ec-3e9b-4052-b0ad-23530b1126c2
+
+
+
+

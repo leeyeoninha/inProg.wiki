@@ -23,11 +23,11 @@ npm run serve
 
 ## 1.3-브라우저로 접근
 - 브라우저에서 http://localhost:8080 접근
-![스크린샷 2024-02-04 오후 11 14 57](https://github.com/leeyeoninha/inProg/assets/30648191/b30a438a-3219-4fb2-a722-ba81714d817b)
+<img src="https://github.com/leeyeoninha/inProg/assets/30648191/b30a438a-3219-4fb2-a722-ba81714d817b" width="60%">
 
 # 2-포트폴리오 앱 구현
 ## 2.0-결과 미리보기
-<img src="https://github.com/leeyeoninha/inProg/assets/30648191/c1fa338e-be9b-49cd-a090-d6792cc26a6b" width="40%">
+<img src="https://github.com/leeyeoninha/inProg/assets/30648191/c1fa338e-be9b-49cd-a090-d6792cc26a6b" width="60%">
 
 ## 2.1-사진 추가 
 

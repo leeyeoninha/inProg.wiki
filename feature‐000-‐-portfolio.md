@@ -19,11 +19,15 @@ cd portolio
 npm run serve
 ```
 
+
+
 ## 1.3-브라우저로 접근
 - 브라우저에서 http://localhost:8080 접근
 ![스크린샷 2024-02-04 오후 11 14 57](https://github.com/leeyeoninha/inProg/assets/30648191/b30a438a-3219-4fb2-a722-ba81714d817b)
 
 # 2-포트폴리오 앱 구현
+## 2.0-결과 미리보기
+https://github.com/leeyeoninha/inProg/assets/30648191/46a399ee-94ad-44b3-8841-6cc82fc993e2
 
 ## 2.1-사진 추가 
 
@@ -75,6 +79,7 @@ export default {
 
 ## 2.3-네임 카드 컴포넌트 생성
 - NameCard.vue를 생성한다.
+- 포트폴리오 제목을 입력한다.
 ```js
 <template>
   <div>

@@ -315,7 +315,7 @@ a{
 
 ```
 ## 2.7-학교 정보 컴포넌트 생성
-- Education.vue 생ㅅㅇ
+- Education.vue 생성
 ```js
 <template>
   <div>

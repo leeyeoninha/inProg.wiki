@@ -239,6 +239,7 @@ a{
 ```
 ## 2.6-연락처 컴포넌트 생성
 - Contact.vue 생성
+
 ```js
 <template>
   <div id="contant">
@@ -312,8 +313,8 @@ a{
 }
 
 </style>
-
 ```
+
 ## 2.7-학교 정보 컴포넌트 생성
 - Education.vue 생성
 ```js

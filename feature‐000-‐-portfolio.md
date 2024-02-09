@@ -27,6 +27,7 @@ npm run serve
 
 # 2-포트폴리오 앱 구현
 ## 2.0-결과 미리보기
+<img src="https://github.com/leeyeoninha/inProg/assets/30648191/c1fa338e-be9b-49cd-a090-d6792cc26a6b" width="40%">
 ![결과 미리보기](https://github.com/leeyeoninha/inProg/assets/30648191/c1fa338e-be9b-49cd-a090-d6792cc26a6b){: width="60%" height="60%"}
 ![스크린샷 2024-02-10 오전 12 47 07](https://github.com/leeyeoninha/inProg/assets/30648191/c1fa338e-be9b-49cd-a090-d6792cc26a6b)
 

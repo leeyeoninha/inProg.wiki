@@ -1,6 +1,6 @@
 # 0-참고
-브랜치 명 : feature-000
-info : VueJs(Front)만을 사용한 포트폴리오 앱
+
+- VueJs(Front)만을 사용한 포트폴리오 앱
 
 # 1-프로젝트 생성
 

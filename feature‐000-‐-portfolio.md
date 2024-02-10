@@ -112,6 +112,8 @@ div {
 
 ## 2.4-자기소개 컴포넌트 생성
 - AboutMe.vue 생성
+
+
 ```js
 <template>
   <div>

@@ -112,7 +112,16 @@ div {
 
 ## 2.4-자기소개 컴포넌트 생성
 - AboutMe.vue 생성
+- 데이터 바인딩이란 Vue 인스턴스의 데이터와 DOM 요소 간의 연결을 의미, 보간법, 디렉티브 방식 존재
+- 보간법(Interpolation) : HTML 태그 안에 이중 중괄호 {{ }}를 이용하여 데이터를 바인딩
+```js
+<p>{{ message }}</p>
 
+```
+- 디렉티브(Directives) : HTML 태그의 속성을 Vue 인스턴스의 데이터와 바인딩
+```
+<img v-bind:src="imageSrc">
+```
 
 ```js
 <template>
@@ -148,7 +157,13 @@ div {
 ```
 
 ## 2.5-정보 컴포넌트 생성
--info.vue 생성
+- info.vue 생성
+- v-if :  조건부 렌더링을 위해 사용하는 디렉티브
+- 생명주기 :  생성될 때부터 소멸될 때까지의 단계
+
+<img src="https://github.com/leeyeoninha/inProg/assets/30648191/50e01907-1e0d-4408-8724-cf4ca17e518c" width="60%">
+
+
 ```js
 <template>
   <div id="info">

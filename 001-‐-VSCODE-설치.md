@@ -16,3 +16,20 @@
 - 언어 수정 : en -> ko
    - en으로 사용해도 문제는 없지만 ko으로 변경 권장
 
+
+# VSCODE 인코딩
+- 기본적으로 vscode 인코딩은 UTF-8이지만 변경이 필요한 경우 변경 가능
+- 인코딩 설정 순서
+   - 1.UTF-8(혹은 다른 인코딩)
+
+<img width="220" alt="스크린샷 2024-03-05 오후 3 33 53" src="https://github.com/leeyeoninha/inProg/assets/30648191/61bdaa78-881e-420b-b977-a0aefff5ce44">
+
+   - 2.Reopen with Encoding 선택
+
+<img width="450" alt="스크린샷 2024-03-05 오후 3 35 07" src="https://github.com/leeyeoninha/inProg/assets/30648191/1fab4b81-8df0-4ffd-9353-8b5e088c9c1b">
+
+   - 3.인코딩 선택
+
+<img width="424" alt="스크린샷 2024-03-05 오후 3 35 37" src="https://github.com/leeyeoninha/inProg/assets/30648191/b0b17653-dbeb-4862-85d2-d48637a30a22">
+
+

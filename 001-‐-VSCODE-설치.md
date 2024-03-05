@@ -20,7 +20,7 @@
 # VSCODE 인코딩
 - 기본적으로 vscode 인코딩은 UTF-8이지만 변경이 필요한 경우 변경 가능
 - 인코딩 설정 순서
-   - 1.UTF-8(혹은 다른 인코딩)
+   - 1.UTF-8(혹은 다른 인코딩) 클릭
 
 <img width="220" alt="스크린샷 2024-03-05 오후 3 33 53" src="https://github.com/leeyeoninha/inProg/assets/30648191/61bdaa78-881e-420b-b977-a0aefff5ce44">
 

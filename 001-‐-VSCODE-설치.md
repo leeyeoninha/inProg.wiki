@@ -15,6 +15,8 @@
 
 - 언어 수정 : en -> ko
    - en으로 사용해도 문제는 없지만 ko으로 변경 권장
+<img width="1036" alt="image" src="https://github.com/leeyeoninha/inProg/assets/30648191/6604beda-fd64-475b-90d3-ecd18600a9e6">
+
 
 
 # VSCODE 인코딩

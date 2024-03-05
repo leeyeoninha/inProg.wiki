@@ -8,8 +8,11 @@
 - HTML파일 생성 ex) index.html
 - 템플릿 생성 1 : ! + tab
 <img width="368" alt="스크린샷 2024-03-05 오후 3 23 48" src="https://github.com/leeyeoninha/inProg/assets/30648191/4af642dd-fa2d-4e74-bd14-f6dd2f9e1324">
+
 - 템플릿 생성 2 : html:5
+
 <img width="461" alt="스크린샷 2024-03-05 오후 3 24 07" src="https://github.com/leeyeoninha/inProg/assets/30648191/24cbe204-8530-4db7-8786-b32fe49e4bc5">
+
 - 언어 수정 : en -> ko
    - en으로 사용해도 문제는 없지만 ko으로 변경 권장
 

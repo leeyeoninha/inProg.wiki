@@ -38,6 +38,8 @@
 # 코드 자동완성
 - vscode는 기본적으로 변수명, 메서드등 자동완성을 지원한다.
 - 참고 : [IntelliSense](https://code.visualstudio.com/docs/editor/intellisense)
-<img width="772" alt="스크린샷 2024-03-05 오후 3 45 04" src="https://github.com/leeyeoninha/inProg/assets/30648191/87f961c7-3671-4ef8-8609-726148cdf616">
+
+<img width="380" alt="스크린샷 2024-03-05 오후 3 45 04" src="https://github.com/leeyeoninha/inProg/assets/30648191/87f961c7-3671-4ef8-8609-726148cdf616">
+
 - 기본으로 제공하는 자동완성 이외 [커스텀](https://kamang-it.tistory.com/entry/VisualStudioCode%EC%BB%A4%EC%8A%A4%ED%85%80-%EC%9E%90%EB%8F%99%EC%99%84%EC%84%B1-%EB%A7%8C%EB%93%A4%EA%B8%B0Snippet-ex-LiveTemplate)도 가능하다
 

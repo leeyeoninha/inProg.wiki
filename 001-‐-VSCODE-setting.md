@@ -48,5 +48,34 @@
 
 # VSCODE에서 Javascript 실행하기
 - 자바스크립트는 기본적으로 웹 브라우저에서 실행되며, 돔객체를 수정하기 위한 언어지만 Node.js를 사용하면 브라우저 외의 환경에서도 자바스크립트를 실행 할 수 있다.
-- Node.Js는 Chrome V8 엔진위에 구축된 자바스크립트 런타임 환경
+
+## Node 설치
+[https://nodejs.org/en](https://nodejs.org/en) 에서 Node 설치
+
+NodeJS는 javascript 런타임 엔진이며
+
+NodeJS를 설치하면 NPM(Node Package Manager)라는 패키지 관리자도 함께 설치 됩니다.
+
+NPM을 통해 Vue.js, Vue CLI등 필요한 라이브러리, 패키지 를 쉽게 설치 가능합니다.
+
+<img width="499" alt="스크린샷 2024-01-13 오후 4 33 11" src="https://github.com/leeyeoninha/inProg/assets/30648191/6b15092e-a0de-4df6-a194-002a353b5fe9">
+
+
+## 자바스크립트 실행
+1. vscode 실행
+2. .js 확장자를 갖는 자바스크립트 파일 생성
+```js
+let name = "홍길동";
+let age = 30;
+console.log(`안녕하세요. 저는 ${name} 입니다. ${age}살입니다.`);
+```
+3. View -> Terminal 선택
+<img width="552" alt="스크린샷 2024-03-26 오후 3 23 28" src="https://github.com/leeyeoninha/inProg/assets/30648191/c7937b5f-6b8d-4429-b44e-ca6cae5345c8">
+4. Terminal에서 node test.js 명령어 실행
+```bash
+node [파일명].js
+# ex) node test.js
+
+```
+<img width="1413" alt="스크린샷 2024-03-26 오후 3 20 53" src="https://github.com/leeyeoninha/inProg/assets/30648191/5f7b230c-fa20-45f0-9c04-d30017e8aab9">
 

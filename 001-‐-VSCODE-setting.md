@@ -71,6 +71,7 @@ console.log(`안녕하세요. 저는 ${name} 입니다. ${age}살입니다.`);
 ```
 3. View -> Terminal 선택
 <img width="552" alt="스크린샷 2024-03-26 오후 3 23 28" src="https://github.com/leeyeoninha/inProg/assets/30648191/c7937b5f-6b8d-4429-b44e-ca6cae5345c8">
+
 4. Terminal에서 node test.js 명령어 실행
 
 ```bash
@@ -79,4 +80,8 @@ node [파일명].js
 ```
 
 <img width="1413" alt="스크린샷 2024-03-26 오후 3 20 53" src="https://github.com/leeyeoninha/inProg/assets/30648191/5f7b230c-fa20-45f0-9c04-d30017e8aab9">
+
+* 주의점
+- 노드는 자바스크립트로 서버측 어플리케이션을 개발할 때 사용하므로 노드 환경에서는 브라우저의 DOM의 직접 접근할 수 없다.
+- 같은 자바스크립트여도 클라이언트(브라우저), 서버측 언어가 다를 수 있다.
 

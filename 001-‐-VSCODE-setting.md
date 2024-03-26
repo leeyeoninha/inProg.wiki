@@ -43,3 +43,10 @@
 
 - 기본으로 제공하는 자동완성 이외 [커스텀](https://kamang-it.tistory.com/entry/VisualStudioCode%EC%BB%A4%EC%8A%A4%ED%85%80-%EC%9E%90%EB%8F%99%EC%99%84%EC%84%B1-%EB%A7%8C%EB%93%A4%EA%B8%B0Snippet-ex-LiveTemplate)도 가능하다
 
+
+
+
+# VSCODE에서 Javascript 실행하기
+- 자바스크립트는 기본적으로 웹 브라우저에서 실행되며, 돔객체를 수정하기 위한 언어지만 Node.js를 사용하면 브라우저 외의 환경에서도 자바스크립트를 실행 할 수 있다.
+- Node.Js는 Chrome V8 엔진위에 구축된 자바스크립트 런타임 환경
+

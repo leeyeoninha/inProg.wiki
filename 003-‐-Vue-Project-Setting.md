@@ -29,10 +29,15 @@ Vue version : Vue 3
 
 
 ## 1.4-플러그인 설치
-- Vue Language Features (Volar) 를 설치한다.
 
-![스크린샷 2024-01-13 오후 4 37 37](https://github.com/leeyeoninha/inProg/assets/30648191/9d5a55e2-50e3-4bb3-9665-2e530e8c719d)
+- vscode로 프로젝트를 오픈하면 vscode가 해당 프로젝트를 분석하여 필요한 플러그인을 추천한다.
 
+![스크린샷 2024-05-10 오후 3 19 39](https://github.com/leeyeoninha/inProg/assets/30648191/d00d9e32-d047-44a8-8d50-56dbca207e70)
+
+- 추천하는 팝업이 뜨지 않을 경우 VSCODE 마켓 플레이스 설치도 가능하다.
+- Vue - Official을 설치한다.
+
+![스크린샷 2024-05-10 오후 3 19 56](https://github.com/leeyeoninha/inProg/assets/30648191/a4877c88-ffa6-4fe5-b6f2-cd367438ab91)
 
 ## 1.5-Run Vue Project
 ```bash

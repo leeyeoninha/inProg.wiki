@@ -1,19 +1,20 @@
 # 프로젝트 생성
 ## vue/cli 설치
-- 이미 vue/cli가 설치되어 있다면 설치할 필요 없다.
+- 만약 이미 vue/cli가 설치되어 있다면, 다시 설치하실 필요는 없습니다
 ```bash
 npm install -g @vue/cli
 ```
 
 ## 프로젝트 생성
-- my-app 프로젝트 생성
-- 버전은 vue3 선택
+- my-app 프로젝트를 생성합니다.
+- 프로젝트 생성 시 vue3를 버전으로 선택합니다.
 ```bash
 vue create my-app
 ```
 
 ## 프로젝트 실행
-- my-app 프로젝트 폴터에서 npm run serve 실행
+- 생성된 my-app 프로젝트 폴더에서 npm run serve를 실행하여 서버를 시작합니다.
+
 ```bash
 cd my-app
 npm run serve
@@ -21,11 +22,10 @@ npm run serve
 
 
 # 레이아웃 구현하기
-- 프로젝트 레이아웃 구현
-- 헤더, 컨텐츠, 푸터로 분할
+- 프로젝트의 레이아웃을 헤더, 컨텐츠, 푸터로 분할하여 구현합니다.
 
 ## layout 구현
-- src/layout/PageLayout.vue 구현
+- src/layout/PageLayout.vue 구현합니다
 
 ```javascript
    <template>
@@ -47,7 +47,7 @@ npm run serve
   }
   </script>
 ```
-- src/layout/PageHeader.vue 구현
+- src/layout/PageHeader.vue 구현합니다
 ```javascript
 <!-- PageHeader.vue -->
 <template>
@@ -70,7 +70,7 @@ export default {
 }
 </script>
 ```
-- src/layout/PageFooter.vue 구현
+- src/layout/PageFooter.vue 구현합니다
 ```javascript
 <!-- PageFooter.vue -->
 <template>

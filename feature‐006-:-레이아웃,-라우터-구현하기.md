@@ -133,37 +133,54 @@ npm install --save vue-router
 - src/router/index.js 구현
 
 ```javascript
+// vue-router 라이브러리에서 createRouter와 createWebHistory 함수를 가져옵니다.
 import { createRouter, createWebHistory } from 'vue-router';
-import Home from '@/components/Home.vue'
+// 페이지 컴포넌트를 가져옵니다.
+import Home from '@/components/Home.vue';
 import AboutMe from '@/components/AboutMe.vue';
-import Info from '@/components/Info.vue'
+import Info from '@/components/Info.vue';
 
+// 라우팅을 위한 경로를 정의합니다. 각 경로는 이름과 해당 경로에 연결될 컴포넌트를 지정합니다.
 const routes = [
-  // "/"으로 요청시 Home 컴포넌트 라우팅
+  // 루트 URL ("/")에 접근하면 Home 컴포넌트가 로드됩니다.
   { path: '/', name: 'Home', component: Home },
-  // "/AboutMe"으로 요청시 AboutME 컴포넌트 라우팅
+  // "/AboutMe" URL에 접근하면 AboutMe 컴포넌트가 로드됩니다.
   { path: '/AboutMe', name: 'AboutMe', component: AboutMe },
+  // "/Info" URL에 접근하면 Info 컴포넌트가 로드됩니다.
   { path: '/Info', name: 'Info', component: Info },
 ];
 
+// createRouter 함수를 사용하여 라우터 인스턴스를 생성합니다. 이 인스턴스는 위에서 정의한 경로(routes)와
+// 웹 히스토리 모드(createWebHistory)를 사용합니다.
 const router = createRouter({
-  history: createWebHistory(),
-  routes
+  history: createWebHistory(), // 브라우저의 히스토리 API를 사용하여 페이지를 전환합니다.
+  routes // 위에서 정의한 라우트 설정을 사용합니다.
 });
 
-
+// 설정된 라우터를 내보냅니다. 이 라우터는 main.js에서 Vue 애플리케이션에 플러그인으로 추가됩니다.
 export default router;
+
+
 ```
 
 - main.js에서 라우터 적용
 ```javascript
-import { createApp } from 'vue'
-import App from './App.vue'
-import router from "./router"; //추가
 
+// Vue 프레임워크의 createApp 함수를 가져옵니다.
+import { createApp } from 'vue'
+// App.vue 파일에서 기본 앱 컴포넌트를 가져옵니다.
+import App from './App.vue'
+// router/index.js에서 정의한 라우터 설정을 가져옵니다.
+import router from "./router"; // 라우터 추가
+
+// App 컴포넌트를 사용하여 Vue 애플리케이션 인스턴스를 생성합니다.
 const app = createApp(App)
+// 생성된 애플리케이션 인스턴스에 라우터 플러그인을 추가합니다. 이를 통해 라우팅 기능이 활성화됩니다.
 app.use(router);
+// 애플리케이션 인스턴스를 페이지의 '#app' 요소에 마운트합니다. 이는 HTML 내에 지정된 요소에 Vue 앱을 연결합니다.
 app.mount('#app')
+
+
 ```
 
 

@@ -113,8 +113,12 @@ export default {
 ```
 ## 결과 확인
 ```
-npm run servels
+npm run serve
 ```
+![스크린샷 2024-05-12 오후 11 12 29](https://github.com/leeyeoninha/inProg/assets/30648191/202f35a7-6d28-4832-9201-bd11deffe735)
+
+
+
 
 # 페이지 이동(라우터 구현)
 

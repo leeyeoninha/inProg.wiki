@@ -1,18 +1,22 @@
-# portfolio
+# 레이아웃, 라우터 구현하기
 
 # 프로젝트 생성
 ## vue/cli 설치
-```
+- 이미 vue/cli가 설치되어 있다면 설치할 필요 없다.
+```bash
 npm install -g @vue/cli
 ```
 
 ## 프로젝트 생성
-```
+- my-app 프로젝트 생성
+- 버전은 vue3 선택
+```bash
 vue create my-app
 ```
 
 ## 프로젝트 실행
-```
+- my-app 프로젝트 폴터에서 npm run serve 실행
+```bash
 cd my-app
 npm run serve
 ```

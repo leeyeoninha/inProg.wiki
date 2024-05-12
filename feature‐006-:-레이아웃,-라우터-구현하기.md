@@ -1,5 +1,3 @@
-# 레이아웃, 라우터 구현하기
-
 # 프로젝트 생성
 ## vue/cli 설치
 - 이미 vue/cli가 설치되어 있다면 설치할 필요 없다.
@@ -22,15 +20,15 @@ npm run serve
 ```
 
 
-# 레이아웃 분할
-- 프로젝트 레이아웃 분할(헤더, 컨텐츠, 푸터)
+# 레이아웃 구현하기
+- 프로젝트 레이아웃 구현
+- 헤더, 컨텐츠, 푸터로 분할
 
 ## layout 구현
-- src/layout폴더 생성
-- PageLayout.vue 구현
+- src/layout/PageLayout.vue 구현
 
 ```javascript
-<template>
+   <template>
     <PageHeader/> <!-- 헤더 컴포넌트 -->
       <router-view/>  <!-- 페이지 이동이 표시될 곳 -->
     <PageFooter/> <!-- 푸터 컴포넌트 -->
@@ -49,8 +47,7 @@ npm run serve
   }
   </script>
 ```
-
-- PageHeader.vue 구현
+- src/layout/PageHeader.vue 구현
 ```javascript
 <!-- PageHeader.vue -->
 <template>
@@ -73,8 +70,7 @@ export default {
 }
 </script>
 ```
-
-- PageFooter.vue구현
+- src/layout/PageFooter.vue 구현
 ```javascript
 <!-- PageFooter.vue -->
 <template>
@@ -116,6 +112,8 @@ export default {
 
 ```
 ## 결과 확인
+
+
 ```
 npm run serve
 ```
@@ -124,16 +122,16 @@ npm run serve
 
 
 
-# 페이지 이동(라우터 구현)
+# 페이지 이동, 라우터 구현
 
-## 페이지 이동을 패키지 설치
+## 페이지 이동을 지원하는 패키지 설치
 ```
 npm install --save vue-router
 ```
 
 ## 라우터 파일 생성
-- src/router 폴더 생성
-- index.js 구현
+- src/router/index.js 구현
+
 ```javascript
 import { createRouter, createWebHistory } from 'vue-router';
 import Home from '@/components/Home.vue'
@@ -170,7 +168,7 @@ app.mount('#app')
 
 
 ## 라우터 컴포넌트 생성
-- src/components폴더의 AboutMe, Home, Info.vue 생성
+- src/components/AboutMe.vue 구현
 
 ```javascript
 // AboutMe
@@ -189,6 +187,8 @@ export default {
 }
 </script>
 ```
+
+- src/components/Info.vue 구현
 ```javascript
 // info.vue
 <template>
@@ -208,10 +208,8 @@ export default {
 </template>
 
 <script>
-
-// Vue.js 컴포넌트를 export합니다. 이 컴포넌트의 이름은 'ContactMe'입니다.
 export default {
-  name: 'ContactMe',
+  name: 'MyInfo',
 
 }
 </script>
@@ -241,8 +239,9 @@ a{
 
 ```
 
+
+- src/components/Home.vue 구현
 ```javascript
-// Home.vue
 <template>
   <div>
     
@@ -264,5 +263,6 @@ div {
 
 ```
 
+## 결과 확인
 https://github.com/leeyeoninha/inProg/assets/30648191/51ecfb47-b016-446a-ae75-18376b99e002
 

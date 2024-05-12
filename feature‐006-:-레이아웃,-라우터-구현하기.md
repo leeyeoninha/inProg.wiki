@@ -165,7 +165,7 @@ export default router;
 
 
 ```
-## 3.2 라우터 적용
+## 3.3 라우터 적용
 - main.js에서 라우터 적용
 ```javascript
 
@@ -186,7 +186,7 @@ app.mount('#app')
 
 ```
 
-## 3.3 라우터 대상 컴포넌트 생성
+## 3.4 라우터 대상 컴포넌트 생성
 
 - src/components/AboutMe.vue 구현
 
@@ -283,6 +283,6 @@ div {
 
 ```
 
-## 결과 확인
+## 3.4 결과 확인
 https://github.com/leeyeoninha/inProg/assets/30648191/51ecfb47-b016-446a-ae75-18376b99e002
 

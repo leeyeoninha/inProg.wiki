@@ -72,10 +72,18 @@ export default {
 
 }
 </script>
+
+<style scoped>
+    header{
+      text-align: center;
+    }
+</style>
+
 ```
 ## 2.3-Footer 구현
 - src/layout/PageFooter.vue 구현합니다
 ```javascript
+
 <!-- PageFooter.vue -->
 <template>
     <hr/>
@@ -89,8 +97,12 @@ export default {
   </script>
   
   <style scoped>
-  
+    footer{
+      text-align: center;
+    }
   </style>
+
+
 ```
 
 ## 2.4-구현한 Layout 적용 
@@ -193,7 +205,8 @@ app.mount('#app')
 - src/components/AboutMe.vue 구현
 
 ```javascript
-// AboutMe
+
+
 <template>
   <div>
     <h2>About Me</h2>
@@ -208,11 +221,19 @@ export default {
   name: 'AboutMe',
 }
 </script>
+
+<style scoped>
+div {
+  text-align: center;
+}
+
+</style>
+
 ```
 
 - src/components/Info.vue 구현
 ```javascript
-// info.vue
+
 <template>
   <div id="info">
     <h2>Info</h2>
@@ -230,15 +251,17 @@ export default {
 </template>
 
 <script>
+
+// Vue.js 컴포넌트를 export합니다. 이 컴포넌트의 이름은 'ContactMe'입니다.
 export default {
-  name: 'MyInfo',
+  name: 'ContactMe',
 
 }
 </script>
 
 <style scoped>
 div {
-  text-align: left;
+  text-align: center;
   margin-bottom: 10px;
   height: 180px;
 }
@@ -264,9 +287,9 @@ a{
 
 - src/components/Home.vue 구현
 ```javascript
+
 <template>
   <div>
-    
     <img id="logo" alt="Vue logo" src="@/assets/hong.jpg">
   </div>
 </template>
@@ -282,6 +305,7 @@ div {
   text-align: center;
 }
 </style>
+
 
 ```
 

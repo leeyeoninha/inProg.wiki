@@ -51,7 +51,7 @@ npm run serve
 ```
 ## 2.2-Header 구현
 - src/layout/PageHeader.vue 구현합니다
-```javascript
+```vue
 <!-- PageHeader.vue -->
 <template>
   <header>

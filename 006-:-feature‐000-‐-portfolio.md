@@ -1,6 +1,7 @@
 # 0-참고
 
 - VueJs(Front)만을 사용한 포트폴리오 앱
+- [샘플 코드](https://github.com/leeyeoninha/inProg/tree/feature-000)
 
 # 1-프로젝트 생성
 

@@ -286,5 +286,6 @@ div {
 ```
 
 ## 3.4-결과 확인
-https://github.com/leeyeoninha/inProg/assets/30648191/51ecfb47-b016-446a-ae75-18376b99e002
+https://github.com/leeyeoninha/inProg/assets/30648191/1e7504c2-0ba8-45f1-be49-16c01570b8fa
+
 

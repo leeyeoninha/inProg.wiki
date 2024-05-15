@@ -1,7 +1,7 @@
 [샘플코드](https://github.com/leeyeoninha/inProg/tree/feature-006)
 
 # 1-프로젝트 생성
-## 1.1 vue/cli 설치
+## 1.1-vue/cli 설치
 - 만약 이미 vue/cli가 설치되어 있다면, 다시 설치하실 필요는 없습니다
 ```bash
 npm install -g @vue/cli
@@ -26,7 +26,7 @@ npm run serve
 # 2-레이아웃 구현하기
 - 프로젝트의 레이아웃을 헤더, 컨텐츠, 푸터로 분할하여 구현합니다.
 
-## 2.1 layout 구현
+## 2.1-layout 구현
 - src/layout/PageLayout.vue 구현합니다
 
 ```javascript

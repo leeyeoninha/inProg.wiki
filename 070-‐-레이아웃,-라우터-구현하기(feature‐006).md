@@ -1,20 +1,20 @@
 [샘플코드](https://github.com/leeyeoninha/inProg/tree/feature-006)
 
-# 1 프로젝트 생성
+# 1-프로젝트 생성
 ## 1.1 vue/cli 설치
 - 만약 이미 vue/cli가 설치되어 있다면, 다시 설치하실 필요는 없습니다
 ```bash
 npm install -g @vue/cli
 ```
 
-## 1.2 프로젝트 생성
+## 1.2-프로젝트 생성
 - my-app 프로젝트를 생성합니다.
 - 프로젝트 생성 시 vue3를 버전으로 선택합니다.
 ```bash
 vue create my-app
 ```
 
-## 1.3 프로젝트 실행
+## 1.3-프로젝트 실행
 - 생성된 my-app 프로젝트 폴더에서 npm run serve를 실행하여 서버를 시작합니다.
 
 ```bash
@@ -23,7 +23,7 @@ npm run serve
 ```
 
 
-# 2 레이아웃 구현하기
+# 2-레이아웃 구현하기
 - 프로젝트의 레이아웃을 헤더, 컨텐츠, 푸터로 분할하여 구현합니다.
 
 ## 2.1 layout 구현
@@ -49,7 +49,7 @@ npm run serve
   }
   </script>
 ```
-## 2.2 Header 구현
+## 2.2-Header 구현
 - src/layout/PageHeader.vue 구현합니다
 ```javascript
 <!-- PageHeader.vue -->
@@ -73,7 +73,7 @@ export default {
 }
 </script>
 ```
-## 2.3 Footer 구현
+## 2.3-Footer 구현
 - src/layout/PageFooter.vue 구현합니다
 ```javascript
 <!-- PageFooter.vue -->
@@ -93,7 +93,7 @@ export default {
   </style>
 ```
 
-## 2.4 구현한 Layout 적용 
+## 2.4-구현한 Layout 적용 
 - App.vue에 layout 적용하기
 ```javascript
 
@@ -116,7 +116,7 @@ export default {
 
 
 ```
-## 2.5 결과 확인
+## 2.5-결과 확인
 
 
 ```
@@ -127,14 +127,14 @@ npm run serve
 
 
 
-# 3 페이지 이동, 라우터 구현
+# 3-페이지 이동, 라우터 구현
 
-## 3.1 페이지 이동을 지원하는 패키지 설치
+## 3.1-페이지 이동을 지원하는 패키지 설치
 ```
 npm install --save vue-router
 ```
 
-## 3.2 라우터 파일 생성
+## 3.2-라우터 파일 생성
 - src/router/index.js 구현
 
 ```javascript
@@ -167,7 +167,7 @@ export default router;
 
 
 ```
-## 3.3 라우터 적용
+## 3.3-라우터 적용
 - main.js에서 라우터 적용
 ```javascript
 
@@ -188,7 +188,7 @@ app.mount('#app')
 
 ```
 
-## 3.4 라우터 대상 컴포넌트 생성
+## 3.4-라우터 대상 컴포넌트 생성
 
 - src/components/AboutMe.vue 구현
 
@@ -285,6 +285,6 @@ div {
 
 ```
 
-## 3.4 결과 확인
+## 3.4-결과 확인
 https://github.com/leeyeoninha/inProg/assets/30648191/51ecfb47-b016-446a-ae75-18376b99e002
 

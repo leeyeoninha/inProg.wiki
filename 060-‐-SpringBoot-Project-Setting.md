@@ -3,7 +3,7 @@
 
 ## 1.1-Create Spring Boot Project
 - [https://start.spring.io/](https://start.spring.io/) 에서 스프링부트 프로젝트를 생성한다.
-- Spring Boot version : 3.2.1
+- Spring Boot version : 3.2.1 -> 해당 버전이 없다면 default로 선택되어있는 버전 선택
 - Java vsersion : 17
 - ADD DEPENDENCIES에서 필요한 의존성을 추가한다.
    * DEPENDENCIES : Spring Web 추가

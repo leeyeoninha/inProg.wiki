@@ -178,11 +178,14 @@ public class MainController {
 # 3-결과
 
 - http://localhost:8080/hello?name=홍길동 
+
 ![스크린샷 2024-05-17 오후 9 37 04](https://github.com/leeyeoninha/inProg/assets/30648191/304b5e78-b8ab-4633-84be-127f75eb4b82)
 
 - http://localhost:8080/hello?name=이순신 
+
 ![스크린샷 2024-05-17 오후 9 38 11](https://github.com/leeyeoninha/inProg/assets/30648191/1e785009-e838-40be-91f9-ad2088f91c59)
 
 - http://localhost:8080/hello?name=손석구
+
 ![스크린샷 2024-05-17 오후 9 38 44](https://github.com/leeyeoninha/inProg/assets/30648191/94f92afc-6302-4584-85c2-30061f72b85d)
 

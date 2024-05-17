@@ -58,6 +58,7 @@ public class MainController {
 #### 템플릿 자동완성
 - @G 까지만 작성하여도 자동완성 추천이 뜬다.
 <img width="1250" alt="스크린샷 2024-05-17 오후 8 35 44" src="https://github.com/leeyeoninha/inProg/assets/30648191/3dc748ef-b398-4cd1-b21c-9369ec70535d">
+
 - 자동완성시 아래와 같이 기본 템플릿 메서드가 생성된다.
 <img width="815" alt="스크린샷 2024-05-17 오후 8 36 51" src="https://github.com/leeyeoninha/inProg/assets/30648191/34886f58-f6a2-4bfa-aecd-608e3e1a1069">
 
@@ -68,6 +69,7 @@ public String sayHello(@RequestParam String name) {
     return "Hello " + name;
 }
 ```
+
 - 여기서 @RequestParam 어노테이션이 파라미터 이름을 명시적으로 지정하지 않습니다. 이 경우, Spring은 자동으로 메소드 파라미터의 이름(name)을 쿼리 파라미터의 이름으로 사용합니다. 즉, 요청 URL에서 name이라는 쿼리 파라미터를 찾아서 이 메소드의 name 파라미터에 바인딩합니다. 따라서, 요청 URL은 http://example.com/hello?name=value 형태가 됩니다.
 ```java
 @GetMapping("/hello")
@@ -75,7 +77,12 @@ public String sayHello(@RequestParam("name") String name) {
     return "Hello " + name;
 }
 ```
+
 - 이 메소드에서는 @RequestParam("name")을 사용하여 쿼리 파라미터의 이름을 명시적으로 name으로 지정합니다. 이 방식은 첫 번째 방식과 결과적으로 같은 기능을 수행하며, URL에서 name 쿼리 파라미터를 찾아 메소드의 name 파라미터에 바인딩합니다. 명시적으로 이름을 지정하는 것은 코드의 명확성과 가독성을 높이는 데 도움이 됩니다.
+
+### 1.1.3-백앤드 통신 테스트
+- 브라우저에 http://localhost:8080/hello?name=crlee 요청 결과 확인
+![스크린샷 2024-05-17 오후 8 46 07](https://github.com/leeyeoninha/inProg/assets/30648191/f8f4a381-a655-4833-9645-922b1b3b80c3)
 
 
 ## 1.2-FrontEnd

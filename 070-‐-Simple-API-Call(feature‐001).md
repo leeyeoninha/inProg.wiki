@@ -35,6 +35,7 @@ public class WebConfig implements WebMvcConfigurer {
     }
 }
 ```
+#  Vue.js 서버 주소를 확인한 후 allowedOrigins()에 입력해주세요.
 
 ### 1.1.2-MainController.java
 - GET /hello API 요청을 처리하는 컨트롤러
@@ -128,36 +129,46 @@ npm install axios
 ```
 
 ### 1.2.3- 전체 코드
-```
+
+```javascript
+
 <template>
+  <!-- Vue 컴포넌트의 템플릿 부분, HTML 마크업 포함 -->
   <div class="hello">
+    <!-- 입력 필드에 name 데이터 바인딩, 사용자 이름 입력 받음 -->
     <input v-model="name" type="text" placeholder="Input Your Name">
+    <!-- 클릭 이벤트 리스너를 통해 fetchHello 메소드 실행 -->
     <button v-on:click="fetchHello">Send</button>
+    <!-- msg 데이터를 화면에 표시, API 호출 결과로 설정 -->
     <h1>{{ msg }}</h1>
   </div>
 </template>
 
-
 <script>
-
+// 필요한 라이브러리나 모듈을 임포트
 import axios from 'axios';
 
 export default {
-  name: 'HelloWorld',
+  name: 'HelloWorld', // 컴포넌트의 이름 설정
   data() {
+    // 컴포넌트의 반응형 데이터 정의
     return {
-      name : null,
-      msg: null,
+      name: null, // 사용자 이름을 저장할 변수
+      msg: null,  // API로부터 받은 메시지를 저장할 변수
     };
   },
   
   methods: {
+    // 서버로부터 인사말을 받아오는 메소드
     fetchHello() {
+      // axios 라이브러리를 사용해 서버에 GET 요청, 쿼리 파라미터로 name 전달
       axios.get(`http://localhost:8080/hello?name=${this.name}`)
         .then(response => {
+          // 응답 성공 시, msg 데이터를 응답으로 설정
           this.msg = response.data;
         })
         .catch(error => {
+          // 에러 발생 시 콘솔에 에러 출력
           console.error(error);
         });
     },
@@ -165,23 +176,30 @@ export default {
 }
 </script>
 
-<!-- Add "scoped" attribute to limit CSS to this component only -->
+<!-- 이 컴포넌트에 한정된 스타일을 정의 -->
 <style scoped>
 h3 {
-  margin: 40px 0 0;
+  margin: 40px 0 0; 
+  /* h3 태그의 상단 마진 설정 */
 }
 ul {
-  list-style-type: none;
-  padding: 0;
+  list-style-type: none;  
+  /* ul 태그의 리스트 스타일 제거 */
+  padding: 0; 
+  /* ul 태그의 패딩 제거 */
 }
 li {
-  display: inline-block;
-  margin: 0 10px;
+  display: inline-block; 
+  /* li 태그를 인라인 블록으로 표시 */
+  margin: 0 10px; 
+  /* li 태그의 마진 설정 */
 }
 a {
-  color: #42b983;
+  color: #42b983; 
+  /* a 태그의 색상 설정 */
 }
 </style>
+
 ```
 
 # 2-결과

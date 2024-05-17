@@ -1,7 +1,7 @@
 # 0-참고 PPT
-[feature.003.pptx](https://github.com/leeyeoninha/inProg/files/14001765/feature.003.pptx)
+- [feature.003.pptx](https://github.com/leeyeoninha/inProg/files/14001765/feature.003.pptx)
 
-[샘플코드](https://github.com/leeyeoninha/inProg/tree/feature-003)
+- [샘플코드](https://github.com/leeyeoninha/inProg/tree/feature-003)
 
 # 1-Front
 ## 1.1-라우터 설정

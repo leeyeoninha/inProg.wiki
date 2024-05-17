@@ -26,6 +26,11 @@ Side Menu Bar에서 Extensions 선택 -> 플러그인 검색으로 아래의 플
 
 
 ## 1.3-Java 설치
+```bash
+# 자바 버전 확인
+java -version
+```
+- 이미 자바가 설치되어 있다면 재설치 불필요
 - ctrl + shift + p
 - Install New JDK 입력
 - 17(LTS) 선택 및 Download

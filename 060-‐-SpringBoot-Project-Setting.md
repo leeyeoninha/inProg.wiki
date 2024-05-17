@@ -57,7 +57,7 @@ java -version
 
 
 
-# 1.5-실행 확인
+## 1.5-실행 확인
 
 - 콘솔창에 이렇게 뜨면 성공
 <img width="1394" alt="스크린샷 2024-05-17 오후 8 33 19" src="https://github.com/leeyeoninha/inProg/assets/30648191/be01884b-c78c-4cf5-a8fe-217e772e01fe">

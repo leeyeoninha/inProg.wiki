@@ -1,8 +1,7 @@
 # 0-참고 PPT
-[feature.002.pptx](https://github.com/leeyeoninha/inProg/files/14001687/feature.002.pptx)
-
-
-[샘플코드](https://github.com/leeyeoninha/inProg/tree/feature-002)
+- [feature.002.pptx](https://github.com/leeyeoninha/inProg/files/14001687/feature.002.pptx)
+- [샘플코드](https://github.com/leeyeoninha/inProg/tree/feature-002)
+- [MVC 샘플코드](https://github.com/leeyeoninha/inProg/wiki/080-%E2%80%90-MVC-%ED%8C%A8%ED%84%B4(feature%E2%80%90008))에 이어서 구현
 
 # 1-Database setting
 

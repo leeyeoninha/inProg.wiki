@@ -55,6 +55,11 @@ public class MainController {
 - @GetMapping : HTTP Get 요청을 특정 메소드와 매핑하며 Post요청에는 @PostMapping,Put요청에는 @PutMapping를 사용한다.
 - @RequestParam : 클라이언트로부터 전달받은 HTTP 요청 파라미터를 메소드의 인자로 사용하게 해준다.
 
+- @G 까지만 작성하여도 자동완성 추천이 뜬다.
+<img width="1250" alt="스크린샷 2024-05-17 오후 8 35 44" src="https://github.com/leeyeoninha/inProg/assets/30648191/3dc748ef-b398-4cd1-b21c-9369ec70535d">
+- 자동완성시 아래와 같이 기본 템플릿 메서드가 생성된다.
+<img width="815" alt="스크린샷 2024-05-17 오후 8 36 51" src="https://github.com/leeyeoninha/inProg/assets/30648191/34886f58-f6a2-4bfa-aecd-608e3e1a1069">
+
 
 ## 1.2-FrontEnd
 

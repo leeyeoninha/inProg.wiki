@@ -1,4 +1,4 @@
-[샘플코드](https://github.com/leeyeoninha/inProg/tree/feature-004)
+- [샘플코드](https://github.com/leeyeoninha/inProg/tree/feature-004)
 
 # 1-로그인 화면 구현
 ## 1.1-로그인 화면

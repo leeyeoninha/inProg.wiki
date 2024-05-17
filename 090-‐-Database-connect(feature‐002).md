@@ -81,6 +81,33 @@ mybatis.configuration.map-underscore-to-camel-case: true # 언더바를 camel ca
 ```
 
 
+## 2.5-Mapper 작성
+- SQL 쿼리를 사용하여 데이터베이스와 어플리케이션 사이의 데이터를 매핑한다.
+- /resources/mappers/memberMapper.xml의 필요 SQL 작성
+```bash
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+
+<!-- namespace 는 @Mapper 어노테이션이 붙은 클래스로 매핑합니다.-->
+<mapper namespace="com.inha.demo.member.dao.MemberMapper">
+    <!-- 
+        id 는 Mapper 클래스의 메서드의 명으로 매핑합니다.
+        resultType는 return Type을 의미하며 Member 객체와 매핑합니다.
+    -->
+    <select id="getMemberByName" resultType="com.inha.demo.member.dto.Member">
+        select * from member where name = #{name}
+    </select>
+</mapper>
+```
+- namespace는 추후 작성할 DAO의 경로와 파일명
+- select 태그의 id는 추후 작성할 DAO의 메서드명
+- select 태그의 resultType은 DTO로 정의하며 해당 SQL의 리턴 타입을 의미한다.
+
+
+
 # 4-결과 확인
 
 

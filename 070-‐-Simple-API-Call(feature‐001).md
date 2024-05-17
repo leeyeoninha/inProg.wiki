@@ -89,8 +89,15 @@ public String sayHello(@RequestParam("name") String name) {
 
 ## 1.2-FrontEnd
 
+- 진행중인 Vue 프로젝트가 없다면 프로젝트 생성을 진행해주세요.
+```
+vue create my-app
+```
+
 ### 1.2.1-axios 패키지 설치
-axios는 자바스크립트에서 사용되는 HTTP 클라이언트 라이브러리입니다. 이 라이브러리를 사용하면 서버에 HTTP 요청을 보내고 응답을 받을 수 있습니다.
+
+- axios는 자바스크립트에서 사용되는 HTTP 클라이언트 라이브러리입니다. 이 라이브러리를 사용하면 서버에 HTTP 요청을 보내고 응답을 받을 수 있습니다.
+
 ```bash
 # axios install
 npm install axios

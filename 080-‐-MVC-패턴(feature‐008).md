@@ -1,5 +1,5 @@
 
-[샘플코드](https://github.com/leeyeoninha/inProg/tree/feature-008)
+- [샘플코드](https://github.com/leeyeoninha/inProg/tree/feature-008)
 
 
 # 1-MVC 패턴 

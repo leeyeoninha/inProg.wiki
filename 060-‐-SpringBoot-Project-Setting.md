@@ -55,3 +55,14 @@ java -version
 
 <img width="332" alt="스크린샷 2024-01-13 오후 4 25 07 1" src="https://github.com/leeyeoninha/inProg/assets/30648191/e0c50ef0-ce9c-4c57-bdd3-609ed4530f69">
 
+
+
+# 1.5-실행 확인
+
+- 콘솔창에 이렇게 뜨면 성공
+<img width="1394" alt="스크린샷 2024-05-17 오후 8 33 19" src="https://github.com/leeyeoninha/inProg/assets/30648191/be01884b-c78c-4cf5-a8fe-217e772e01fe">
+
+- 브라우저에 이렇게 뜨면 성공
+<img width="692" alt="스크린샷 2024-05-17 오후 8 33 07" src="https://github.com/leeyeoninha/inProg/assets/30648191/a3748753-39bd-4831-8cfc-83cc61f836df">
+
+

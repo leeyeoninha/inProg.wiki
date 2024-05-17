@@ -85,7 +85,7 @@ public class Member {
 
 
 
-## 2.2-DAO 작성
+## 2.2-dao 작성
 DAO : DAO는 데이터 액세스 객체(Data Access Object)를 의미하며, DAO는 데이터베이스나 다른 영속성 저장소와의 상호작용을 담당하는 계층이다.
 
 * 지금은 Database를 연결하지 않고, 입력값에 대한 결과값을 리턴한다.

@@ -81,7 +81,9 @@ public String sayHello(@RequestParam("name") String name) {
 - 이 메소드에서는 @RequestParam("name")을 사용하여 쿼리 파라미터의 이름을 명시적으로 name으로 지정합니다. 이 방식은 첫 번째 방식과 결과적으로 같은 기능을 수행하며, URL에서 name 쿼리 파라미터를 찾아 메소드의 name 파라미터에 바인딩합니다. 명시적으로 이름을 지정하는 것은 코드의 명확성과 가독성을 높이는 데 도움이 됩니다.
 
 ### 1.1.3-백앤드 통신 테스트
+
 - 브라우저에 http://localhost:8080/hello?name=crlee 요청 결과 확인
+
 ![스크린샷 2024-05-17 오후 8 46 07](https://github.com/leeyeoninha/inProg/assets/30648191/f8f4a381-a655-4833-9645-922b1b3b80c3)
 
 

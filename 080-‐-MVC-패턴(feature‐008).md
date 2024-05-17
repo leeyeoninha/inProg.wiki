@@ -1,9 +1,9 @@
-# MVC 패턴
 
 
 
-# 1-기타 코드 설명
-## 1.1-Backend
+
+# 1-MVC 패턴 
+## 1.1-MVC 패턴
 
 ### 1.1.1-Spring MVC
 Model-View-Controller의 약자로, 어플리케이션의 구조를 세 가지 주요 컴포넌트로 분리하여 개발 하는 패턴
@@ -24,7 +24,7 @@
 * @Autowired : 스프링 컨테이너에서 관리되는 빈(Bean) 객체를 자동으로 주입한다.
 
 
-
+# 2-MVC 코드
 ## 2.1-dto 작성
 
 DTO : DTO(Data Transfer Object)란 계층간 데이터 교환을 위해 사용하는 객체(Java Beans)이다
@@ -87,6 +87,7 @@ public class Member {
 
 ## 2.2-DAO 작성
 DAO : DAO는 데이터 액세스 객체(Data Access Object)를 의미하며, DAO는 데이터베이스나 다른 영속성 저장소와의 상호작용을 담당하는 계층이다.
+
 * 지금은 Database를 연결하지 않고, 입력값에 대한 결과값을 리턴한다.
 
 ```java
@@ -115,10 +116,7 @@ public class MemberMapper {
 
 ```
 
-
-
-
-## 2.6-service 작성
+## 2.3-service 작성
 스프링에서 service는 주로 비즈니스 로직을 처리하는 계층이다.
 
 ```java
@@ -149,7 +147,7 @@ public class MemberService{
 ```
 
 
-## 2.7-controller 작성
+## 2.4-controller 작성
 스프링에서 컨트롤러(Controller)는 사용자의 요청을 처리하고, 응답을 반환하는 역할을 담당한다.
 ```java
 @RestController //이 클래스가 RESTful API를 처리하는 컨트롤러임을 나타냅니다.
@@ -175,3 +173,16 @@ public class MainController {
     }
 }
 ```
+
+
+# 3-결과
+
+- http://localhost:8080/hello?name=홍길동 
+![스크린샷 2024-05-17 오후 9 37 04](https://github.com/leeyeoninha/inProg/assets/30648191/304b5e78-b8ab-4633-84be-127f75eb4b82)
+
+- http://localhost:8080/hello?name=이순신 
+![스크린샷 2024-05-17 오후 9 38 11](https://github.com/leeyeoninha/inProg/assets/30648191/1e785009-e838-40be-91f9-ad2088f91c59)
+
+- http://localhost:8080/hello?name=손석구
+![스크린샷 2024-05-17 오후 9 38 44](https://github.com/leeyeoninha/inProg/assets/30648191/94f92afc-6302-4584-85c2-30061f72b85d)
+

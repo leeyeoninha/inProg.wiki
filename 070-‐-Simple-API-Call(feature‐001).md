@@ -35,7 +35,7 @@ public class WebConfig implements WebMvcConfigurer {
     }
 }
 ```
-#  Vue.js 서버 주소를 확인한 후 allowedOrigins()에 입력해주세요.
+* Vue.js 서버 주소를 확인한 후 allowedOrigins()에 입력해주세요.
 
 ### 1.1.2-MainController.java
 - GET /hello API 요청을 처리하는 컨트롤러

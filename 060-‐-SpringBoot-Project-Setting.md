@@ -42,8 +42,6 @@ java -version
 # cmd에서 명령어 실행
 java -version
 ```
-![image](https://github.com/leeyeoninha/inProg/assets/30648191/e620f021-aa6f-4f85-98eb-5903d0eb9f02)
-
 
 ## 1.4-Project Run
 - DemoApplication의 run 버튼으로 실행

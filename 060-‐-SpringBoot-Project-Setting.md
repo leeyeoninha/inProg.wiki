@@ -44,6 +44,9 @@ java -version
 ```
 
 ## 1.4-Project Run
+
+- Create Spring Boot Project에서 GENERATE 한 결과물을 VSCODE로 OPEN
+
 - DemoApplication의 run 버튼으로 실행
 ![image](https://github.com/leeyeoninha/inProg/assets/30648191/ef2a6359-0091-43ee-a70a-812bcd137606)
 

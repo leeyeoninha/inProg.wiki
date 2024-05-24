@@ -67,3 +67,8 @@ java -version
 <img width="692" alt="스크린샷 2024-05-17 오후 8 33 07" src="https://github.com/leeyeoninha/inProg/assets/30648191/a3748753-39bd-4831-8cfc-83cc61f836df">
 
 
+## 1.6-포트 변경
+- application.properties 파일을 열고 server.port = 8090를 입력
+```
+server.port=8090
+```

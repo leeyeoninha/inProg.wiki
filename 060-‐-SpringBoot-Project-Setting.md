@@ -68,6 +68,7 @@ java -version
 
 
 ## 1.6-포트 변경
+- 뷰 프로젝트와 포트가 충돌될때 포트를 변경해야 함
 - application.properties 파일을 열고 server.port = 8090를 입력
 ```
 server.port=8090

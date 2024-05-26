@@ -20,7 +20,6 @@
   </div>
 </template>
 ```
-![image](https://github.com/leeyeoninha/inProg/assets/153468902/128e3c74-e5ff-45c6-94a7-2616e5fc29cc)
 
 ```javascript
 <style scoped>
@@ -46,7 +45,6 @@
 }
 </style>
 ```
-![image](https://github.com/leeyeoninha/inProg/assets/153468902/d4ab9527-01c8-4008-ad9f-57a4f3cd1e05)
 
 
 ## FriendCard 페이지
@@ -59,7 +57,6 @@
   </div>
 </template>
 ```
-![image](https://github.com/leeyeoninha/inProg/assets/153468902/74ad220c-5c39-450f-9b33-ad8c952f5e4e)
 
 ```javascript
 
@@ -84,4 +81,3 @@
 }
 </style>
 ```
-![image](https://github.com/leeyeoninha/inProg/assets/153468902/a5fa5ea9-acbd-4061-a341-ac9347612e69)

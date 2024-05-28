@@ -2,6 +2,7 @@
 # 1-Spring Boot 프로젝트 생성
 
 ## 1.1-Create Spring Boot Project
+### 1.1.1-spring initializr으로 생성하기
 - [https://start.spring.io/](https://start.spring.io/) 에서 스프링부트 프로젝트를 생성한다.
 - Spring Boot version : 3.2.5 -> 해당 버전이 없다면 default로 선택되어있는 버전 선택
 - Java vsersion : 17
@@ -9,8 +10,15 @@
    * DEPENDENCIES : Spring Web 추가
 - GENERATE
 
-<img width="1279" alt="스크린샷 2024-05-18 오후 8 36 29" src="https://github.com/leeyeoninha/inProg/assets/30648191/192f90b6-957a-4890-a44b-c031b960e5d1">
 
+### 1.1.1-vscode에서 생성하기
+1. 1.2의 플러그인 Spring Boot Extension Pack이게 먼저 설치 되어야 한다.
+2. CTRL + SHIFT + P를 누른다.
+3. Spring Boot 선택
+5. 필요 설정 입력 (gradle, java, spring 버전, 자바 버전, 패키지등)
+6. 의존성은 Spring MVC 선택
+
+<img width="1279" alt="스크린샷 2024-05-18 오후 8 36 29" src="https://github.com/leeyeoninha/inProg/assets/30648191/192f90b6-957a-4890-a44b-c031b960e5d1">
 
 
 ## 1.2-플러그인 설치

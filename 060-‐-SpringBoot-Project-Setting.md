@@ -11,6 +11,9 @@
 - GENERATE
 
 
+<img width="1279" alt="스크린샷 2024-05-18 오후 8 36 29" src="https://github.com/leeyeoninha/inProg/assets/30648191/192f90b6-957a-4890-a44b-c031b960e5d1">
+
+
 ### 1.1.1-vscode에서 생성하기
 1. 1.2의 플러그인 Spring Boot Extension Pack이게 먼저 설치 되어야 한다.
 2. CTRL + SHIFT + P를 누른다.
@@ -18,7 +21,9 @@
 5. 필요 설정 입력 (gradle, java, spring 버전, 자바 버전, 패키지등)
 6. 의존성은 Spring MVC 선택
 
-<img width="1279" alt="스크린샷 2024-05-18 오후 8 36 29" src="https://github.com/leeyeoninha/inProg/assets/30648191/192f90b6-957a-4890-a44b-c031b960e5d1">
+
+https://github.com/leeyeoninha/inProg/assets/30648191/dcb9905e-4772-4d63-81dd-4ffbbd26004e
+
 
 
 ## 1.2-플러그인 설치

@@ -68,15 +68,15 @@ runtimeOnly 'com.mysql:mysql-connector-j'
 
 ```bash
 # Database Connect
-spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver # Driver name
-spring.datasource.url=jdbc:mysql://localhost:3306/my_database?serverTimezone=UTC&characterEncoding=UTF-8 # DB URL
-spring.datasource.username=root # DB 유저 ID
-spring.datasource.password=1234 # DB 유저 PWD
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+spring.datasource.url=jdbc:mysql://localhost:3306/my_database?serverTimezone=UTC&characterEncoding=UTF-8
+spring.datasource.username=root
+spring.datasource.password=1234
 
 
 # Mybatis
-mybatis.mapper-locations: classpath:mappers/*.xml # mapper.xml 위치
-mybatis.configuration.map-underscore-to-camel-case: true # 언더바를 camel case로 변환하는 옵션
+mybatis.mapper-locations: classpath:mappers/*.xml
+mybatis.configuration.map-underscore-to-camel-case: true
 ```
 
 
